@@ -1,0 +1,9 @@
+# Two 2-D NetCDF slices.  Each period is explicitly declared; it is not parsed
+# from the filename.  Format, IDs, names and plotting defaults are omitted.
+[[models]]
+files = [
+  { path = "data/period-10.nc", period = 10.0 },
+  { path = "data/period-20.nc", period = 20.0 },
+]
+units = { period = "s", vs = "km/s" }
+representation = "absolute"

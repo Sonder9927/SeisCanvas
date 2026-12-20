@@ -1,0 +1,216 @@
+{
+  "before_commit": "f8752fa",
+  "after": "working tree (RC final)",
+  "configs": "temporary copies of existing synthetic suite with explicit [style] removed; section copy sets view.type=section",
+  "items": {
+    "01-2d-hole": {
+      "source": "hole.toml",
+      "outputs": {
+        "before_png_300": {
+          "path": "docs/validation/v0.1.0/assets/release-candidate/publication/before/01-2d-hole-300dpi.png",
+          "size_px": [
+            2126,
+            2194
+          ],
+          "dpi": [
+            300.0,
+            300.0
+          ],
+          "bytes": 110359,
+          "sha256": "f7d06927e36b30eab2c2986c9f4029789040f057ec994f085373c837feea15ef"
+        },
+        "after_png_300": {
+          "path": "docs/validation/v0.1.0/assets/release-candidate/publication/after/01-2d-hole-300dpi.png",
+          "size_px": [
+            2126,
+            2194
+          ],
+          "dpi": [
+            300.0,
+            300.0
+          ],
+          "bytes": 97660,
+          "sha256": "3d0d381c28ce430c5a71c27c33eb1d828451eac5f4ada9f2dc04f152742f167a"
+        },
+        "01-2d-hole-300dpi.pdf": {
+          "path": "docs/validation/v0.1.0/assets/release-candidate/publication/after/01-2d-hole-300dpi.pdf",
+          "bytes": 57700,
+          "sha256": "6d7f95de958a5496138c5503d0d8d99db47776d1ec4117ee3904ccd255fc81c3",
+          "pdf_header": "%PDF-1.4",
+          "font_type3": false,
+          "cid_font_true": true,
+          "embedded_font_stream": true
+        },
+        "01-2d-hole-300dpi.svg": {
+          "path": "docs/validation/v0.1.0/assets/release-candidate/publication/after/01-2d-hole-300dpi.svg",
+          "bytes": 80379,
+          "sha256": "c98a76e7d623390437599e3a4694af310bf3b8e72c4e3263844da11e294b9ad4",
+          "text_elements": 24,
+          "path_elements": 24,
+          "image_elements": 2,
+          "helvetica_first_family": true
+        }
+      }
+    },
+    "02-period-tpwt": {
+      "source": "tpwt.toml",
+      "outputs": {
+        "before_png_300": {
+          "path": "docs/validation/v0.1.0/assets/release-candidate/publication/before/02-period-tpwt-300dpi.png",
+          "size_px": [
+            2126,
+            2124
+          ],
+          "dpi": [
+            300.0,
+            300.0
+          ],
+          "bytes": 122487,
+          "sha256": "ebe134a00fb2a2c16f7300a836a58f5011570618bf71e6f858c8dfe02f0e993f"
+        },
+        "after_png_300": {
+          "path": "docs/validation/v0.1.0/assets/release-candidate/publication/after/02-period-tpwt-300dpi.png",
+          "size_px": [
+            2126,
+            2124
+          ],
+          "dpi": [
+            300.0,
+            300.0
+          ],
+          "bytes": 113396,
+          "sha256": "24a70a367c5c6780dce88dff2a7c6d14d04c0fd43fc4c73611b200144026ade0"
+        },
+        "02-period-tpwt-300dpi.pdf": {
+          "path": "docs/validation/v0.1.0/assets/release-candidate/publication/after/02-period-tpwt-300dpi.pdf",
+          "bytes": 45862,
+          "sha256": "1ad9c6b1b8c9b8c25683dca9413296fea7a5779154255b52c48a82065d123654",
+          "pdf_header": "%PDF-1.4",
+          "font_type3": false,
+          "cid_font_true": true,
+          "embedded_font_stream": true
+        },
+        "02-period-tpwt-300dpi.svg": {
+          "path": "docs/validation/v0.1.0/assets/release-candidate/publication/after/02-period-tpwt-300dpi.svg",
+          "bytes": 79860,
+          "sha256": "053affd5f5356e5e3cc57ba2cc1353948c4cf6e8a3312a95c2aa6e636bb660d5",
+          "text_elements": 18,
+          "path_elements": 23,
+          "image_elements": 2,
+          "helvetica_first_family": true
+        }
+      }
+    },
+    "03-depth-fft": {
+      "source": "seiscanvas.toml",
+      "outputs": {
+        "before_png_300": {
+          "path": "docs/validation/v0.1.0/assets/release-candidate/publication/before/03-depth-fft-300dpi.png",
+          "size_px": [
+            2126,
+            2194
+          ],
+          "dpi": [
+            300.0,
+            300.0
+          ],
+          "bytes": 256583,
+          "sha256": "1d55e2efd2784f2115766f9f2dc2504f9fb84205d7c4d91aa412120ce5f635f6"
+        },
+        "after_png_300": {
+          "path": "docs/validation/v0.1.0/assets/release-candidate/publication/after/03-depth-fft-300dpi.png",
+          "size_px": [
+            2126,
+            2194
+          ],
+          "dpi": [
+            300.0,
+            300.0
+          ],
+          "bytes": 241314,
+          "sha256": "cc411f1718ea162b2336a92b118537b70fbd272f271357fa9442f39985754ebb"
+        },
+        "03-depth-fft-300dpi.pdf": {
+          "path": "docs/validation/v0.1.0/assets/release-candidate/publication/after/03-depth-fft-300dpi.pdf",
+          "bytes": 135841,
+          "sha256": "f31efe7d3d95e73550cea265e266a3d9919a0630b470f6587d39f161ae5f5d6e",
+          "pdf_header": "%PDF-1.4",
+          "font_type3": false,
+          "cid_font_true": true,
+          "embedded_font_stream": true
+        },
+        "03-depth-fft-300dpi.svg": {
+          "path": "docs/validation/v0.1.0/assets/release-candidate/publication/after/03-depth-fft-300dpi.svg",
+          "bytes": 207654,
+          "sha256": "73345248d3603c4f36166e2519abbc373d756e01a7292d1b925a631f29cc3a3e",
+          "text_elements": 20,
+          "path_elements": 29,
+          "image_elements": 3,
+          "helvetica_first_family": true
+        },
+        "after_png_600": {
+          "path": "docs/validation/v0.1.0/assets/release-candidate/publication/after/03-depth-fft-600dpi.png",
+          "size_px": [
+            4252,
+            4389
+          ],
+          "dpi": [
+            600.0,
+            600.0
+          ],
+          "bytes": 444119,
+          "sha256": "6bd1096cf0f163371edad861b961c0fcdeffff2d48bf0e398959b79ba82308c4"
+        }
+      }
+    },
+    "04-section-fft": {
+      "source": "seiscanvas.toml",
+      "outputs": {
+        "before_png_300": {
+          "path": "docs/validation/v0.1.0/assets/release-candidate/publication/before/04-section-fft-300dpi.png",
+          "size_px": [
+            2126,
+            1246
+          ],
+          "dpi": [
+            300.0,
+            300.0
+          ],
+          "bytes": 67923,
+          "sha256": "4e67f400abfb86a5c4f0a4e1c11183274c32381b48f321c6ca289f00e51ee50f"
+        },
+        "after_png_300": {
+          "path": "docs/validation/v0.1.0/assets/release-candidate/publication/after/04-section-fft-300dpi.png",
+          "size_px": [
+            2126,
+            1246
+          ],
+          "dpi": [
+            300.0,
+            300.0
+          ],
+          "bytes": 58287,
+          "sha256": "67d022a886819809860f8528c3769eff39656c464e4a400385e22579f6178672"
+        },
+        "04-section-fft-300dpi.pdf": {
+          "path": "docs/validation/v0.1.0/assets/release-candidate/publication/after/04-section-fft-300dpi.pdf",
+          "bytes": 27396,
+          "sha256": "b226a190971fc4b2d7cdabc37dca1194de3d870c83cc61202f7d438a11853182",
+          "pdf_header": "%PDF-1.4",
+          "font_type3": false,
+          "cid_font_true": true,
+          "embedded_font_stream": true
+        },
+        "04-section-fft-300dpi.svg": {
+          "path": "docs/validation/v0.1.0/assets/release-candidate/publication/after/04-section-fft-300dpi.svg",
+          "bytes": 28614,
+          "sha256": "3975226875be4c110c42a12b91a9ed5d5516af75ee1439edeb9492cfb7460412",
+          "text_elements": 18,
+          "path_elements": 22,
+          "image_elements": 2,
+          "helvetica_first_family": true
+        }
+      }
+    }
+  }
+}

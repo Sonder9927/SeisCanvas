@@ -1,0 +1,25 @@
+{
+  "workflow": ".github/workflows/final-validation.yml",
+  "matrix": [
+    "macos-latest",
+    "windows-latest",
+    "ubuntu-latest"
+  ],
+  "structure_checks": {
+    "macos-latest": true,
+    "windows-latest": true,
+    "ubuntu-latest": true,
+    "platform_smoke": true,
+    "locked_sync": true,
+    "frontend": true
+  },
+  "executed_runner_os": [
+    "macos (local host)"
+  ],
+  "not_executed_runner_os": [
+    "windows-latest",
+    "ubuntu-latest"
+  ],
+  "status": "workflow authored + locally validated on macOS only; remote matrix pending user-triggered push/run",
+  "local_smoke": "passed"
+}

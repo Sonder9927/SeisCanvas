@@ -1,0 +1,391 @@
+{
+  "generated_by": "scripts/final_validation_stability.py",
+  "model": "supplied synthetic FFT/vs (9 depth levels), one ProjectState/session",
+  "runs": {
+    "total_iterations": 620,
+    "warmup": 20,
+    "measured": 600,
+    "measured_start_revision": 21,
+    "final_revision": 621
+  },
+  "timing_seconds": {
+    "warmup": 5.2701578750275075,
+    "measured": 1419.5105085420655,
+    "measured_ms_per_iteration": 2365.850847570109
+  },
+  "warmup_render_targets": {
+    "map": 15,
+    "section": 5
+  },
+  "measured_renders": {
+    "map": 450,
+    "section": 150
+  },
+  "operations": {
+    "each_iteration": "update_config (validated, revision+1) + one map or section render",
+    "map": "cycle native depth [100..500], colormap [RdBu,coolwarm,RdYlBu,Spectral], reverse, absolute/relative mode, width [8.5,12,17.5,18] cm",
+    "section": "cycle split_depth boundary [150..450] km and width [12,17.5,18] cm with two independent bands"
+  },
+  "revision": {
+    "initial": 1,
+    "final": 621
+  },
+  "state_matches_last_config": true,
+  "cache": {
+    "final": {
+      "map_render_hits": 0,
+      "map_render_misses": 465,
+      "map_prep_hits": 0,
+      "map_prep_misses": 465,
+      "section_render_hits": 0,
+      "section_render_misses": 155,
+      "map_prep_entries": 4,
+      "map_prep_cache_limit": 4
+    },
+    "max_map_prep_entries": 4,
+    "limit": 4,
+    "bounded": true
+  },
+  "checkpoints": [
+    {
+      "iteration": 0,
+      "revision": 21,
+      "rss_mb": 303.953125,
+      "peak_rss_mb": 303.984375,
+      "tracemalloc_current_mb": 0.00064849853515625,
+      "tracemalloc_peak_mb": 0.0008373260498046875,
+      "gc_objects": 163294,
+      "matplotlib_objects": {
+        "figure": 0,
+        "figure_canvas_agg": 0,
+        "axes": 0,
+        "quadmesh": 0,
+        "polycollection": 0,
+        "colorbar": 0
+      },
+      "gc_garbage": 0,
+      "cache_stats": {
+        "map_render_hits": 0,
+        "map_render_misses": 15,
+        "map_prep_hits": 0,
+        "map_prep_misses": 15,
+        "section_render_hits": 0,
+        "section_render_misses": 5,
+        "map_prep_entries": 4,
+        "map_prep_cache_limit": 4
+      }
+    },
+    {
+      "iteration": 100,
+      "revision": 121,
+      "rss_mb": 328.34375,
+      "peak_rss_mb": 338.8125,
+      "tracemalloc_current_mb": 2.717604637145996,
+      "tracemalloc_peak_mb": 94.09679889678955,
+      "gc_objects": 163292,
+      "matplotlib_objects": {
+        "figure": 0,
+        "figure_canvas_agg": 0,
+        "axes": 0,
+        "quadmesh": 0,
+        "polycollection": 0,
+        "colorbar": 0
+      },
+      "gc_garbage": 0,
+      "cache_stats": {
+        "map_render_hits": 0,
+        "map_render_misses": 90,
+        "map_prep_hits": 0,
+        "map_prep_misses": 90,
+        "section_render_hits": 0,
+        "section_render_misses": 30,
+        "map_prep_entries": 4,
+        "map_prep_cache_limit": 4
+      }
+    },
+    {
+      "iteration": 200,
+      "revision": 221,
+      "rss_mb": 329.890625,
+      "peak_rss_mb": 338.8125,
+      "tracemalloc_current_mb": 2.7099523544311523,
+      "tracemalloc_peak_mb": 94.09679889678955,
+      "gc_objects": 163293,
+      "matplotlib_objects": {
+        "figure": 0,
+        "figure_canvas_agg": 0,
+        "axes": 0,
+        "quadmesh": 0,
+        "polycollection": 0,
+        "colorbar": 0
+      },
+      "gc_garbage": 0,
+      "cache_stats": {
+        "map_render_hits": 0,
+        "map_render_misses": 165,
+        "map_prep_hits": 0,
+        "map_prep_misses": 165,
+        "section_render_hits": 0,
+        "section_render_misses": 55,
+        "map_prep_entries": 4,
+        "map_prep_cache_limit": 4
+      }
+    },
+    {
+      "iteration": 300,
+      "revision": 321,
+      "rss_mb": 328.84375,
+      "peak_rss_mb": 340.421875,
+      "tracemalloc_current_mb": 2.723179817199707,
+      "tracemalloc_peak_mb": 94.15706825256348,
+      "gc_objects": 163294,
+      "matplotlib_objects": {
+        "figure": 0,
+        "figure_canvas_agg": 0,
+        "axes": 0,
+        "quadmesh": 0,
+        "polycollection": 0,
+        "colorbar": 0
+      },
+      "gc_garbage": 0,
+      "cache_stats": {
+        "map_render_hits": 0,
+        "map_render_misses": 240,
+        "map_prep_hits": 0,
+        "map_prep_misses": 240,
+        "section_render_hits": 0,
+        "section_render_misses": 80,
+        "map_prep_entries": 4,
+        "map_prep_cache_limit": 4
+      }
+    },
+    {
+      "iteration": 400,
+      "revision": 421,
+      "rss_mb": 333.46875,
+      "peak_rss_mb": 340.421875,
+      "tracemalloc_current_mb": 2.723489761352539,
+      "tracemalloc_peak_mb": 94.15706825256348,
+      "gc_objects": 163295,
+      "matplotlib_objects": {
+        "figure": 0,
+        "figure_canvas_agg": 0,
+        "axes": 0,
+        "quadmesh": 0,
+        "polycollection": 0,
+        "colorbar": 0
+      },
+      "gc_garbage": 0,
+      "cache_stats": {
+        "map_render_hits": 0,
+        "map_render_misses": 315,
+        "map_prep_hits": 0,
+        "map_prep_misses": 315,
+        "section_render_hits": 0,
+        "section_render_misses": 105,
+        "map_prep_entries": 4,
+        "map_prep_cache_limit": 4
+      }
+    },
+    {
+      "iteration": 500,
+      "revision": 521,
+      "rss_mb": 330.0625,
+      "peak_rss_mb": 343.09375,
+      "tracemalloc_current_mb": 6.379509925842285,
+      "tracemalloc_peak_mb": 94.15706825256348,
+      "gc_objects": 163296,
+      "matplotlib_objects": {
+        "figure": 0,
+        "figure_canvas_agg": 0,
+        "axes": 0,
+        "quadmesh": 0,
+        "polycollection": 0,
+        "colorbar": 0
+      },
+      "gc_garbage": 0,
+      "cache_stats": {
+        "map_render_hits": 0,
+        "map_render_misses": 390,
+        "map_prep_hits": 0,
+        "map_prep_misses": 390,
+        "section_render_hits": 0,
+        "section_render_misses": 130,
+        "map_prep_entries": 4,
+        "map_prep_cache_limit": 4
+      }
+    },
+    {
+      "iteration": 600,
+      "revision": 621,
+      "rss_mb": 255.84375,
+      "peak_rss_mb": 343.09375,
+      "tracemalloc_current_mb": 6.386569023132324,
+      "tracemalloc_peak_mb": 94.15706825256348,
+      "gc_objects": 163297,
+      "matplotlib_objects": {
+        "figure": 0,
+        "figure_canvas_agg": 0,
+        "axes": 0,
+        "quadmesh": 0,
+        "polycollection": 0,
+        "colorbar": 0
+      },
+      "gc_garbage": 0,
+      "cache_stats": {
+        "map_render_hits": 0,
+        "map_render_misses": 465,
+        "map_prep_hits": 0,
+        "map_prep_misses": 465,
+        "section_render_hits": 0,
+        "section_render_misses": 155,
+        "map_prep_entries": 4,
+        "map_prep_cache_limit": 4
+      }
+    },
+    {
+      "iteration": 600,
+      "revision": 621,
+      "rss_mb": 249.09375,
+      "peak_rss_mb": 343.09375,
+      "tracemalloc_current_mb": 6.364873886108398,
+      "tracemalloc_peak_mb": 94.15706825256348,
+      "gc_objects": 163297,
+      "matplotlib_objects": {
+        "figure": 0,
+        "figure_canvas_agg": 0,
+        "axes": 0,
+        "quadmesh": 0,
+        "polycollection": 0,
+        "colorbar": 0
+      },
+      "gc_garbage": 0,
+      "cache_stats": {
+        "map_render_hits": 0,
+        "map_render_misses": 465,
+        "map_prep_hits": 0,
+        "map_prep_misses": 465,
+        "section_render_hits": 0,
+        "section_render_misses": 155,
+        "map_prep_entries": 4,
+        "map_prep_cache_limit": 4
+      }
+    }
+  ],
+  "memory": {
+    "rss_mb_start": 303.953125,
+    "rss_mb_final": 221.359375,
+    "peak_rss_mb": 343.09375,
+    "tracemalloc_current_mb_start": 0.00064849853515625,
+    "tracemalloc_current_mb_final": 6.366612434387207,
+    "tracemalloc_peak_mb": 94.15706825256348,
+    "rss_mb_series": [
+      303.953125,
+      328.34375,
+      329.890625,
+      328.84375,
+      333.46875,
+      330.0625,
+      255.84375,
+      249.09375
+    ],
+    "peak_rss_mb_series": [
+      303.984375,
+      338.8125,
+      338.8125,
+      340.421875,
+      340.421875,
+      343.09375,
+      343.09375,
+      343.09375
+    ],
+    "tracemalloc_current_mb_series": [
+      0.00064849853515625,
+      2.717604637145996,
+      2.7099523544311523,
+      2.723179817199707,
+      2.723489761352539,
+      6.379509925842285,
+      6.386569023132324,
+      6.364873886108398
+    ],
+    "tracemalloc_top_growth": [
+      {
+        "file": "<redacted-python-prefix>/lib/python3.12/pathlib.py",
+        "line": 404,
+        "size_diff_kib": 3754.6875,
+        "count_diff": 1
+      },
+      {
+        "file": "<redacted-repo-root>/src/seiscanvas/render/engine.py",
+        "line": 654,
+        "size_diff_kib": 1800.375,
+        "count_diff": 8
+      },
+      {
+        "file": "<redacted-python-prefix>/lib/python3.12/copy.py",
+        "line": 143,
+        "size_diff_kib": 230.0390625,
+        "count_diff": 7
+      },
+      {
+        "file": "<redacted-repo-root>/src/seiscanvas/core/reference.py",
+        "line": 730,
+        "size_diff_kib": 229.9921875,
+        "count_diff": 6
+      },
+      {
+        "file": "<redacted-repo-root>/src/seiscanvas/render/engine.py",
+        "line": 1625,
+        "size_diff_kib": 164.8984375,
+        "count_diff": 2
+      },
+      {
+        "file": "<redacted-python-prefix>/lib/python3.12/json/encoder.py",
+        "line": 258,
+        "size_diff_kib": 39.1015625,
+        "count_diff": 6
+      },
+      {
+        "file": "<redacted-repo-root>/.venv/lib/python3.12/site-packages/xarray/core/variable.py",
+        "line": 2743,
+        "size_diff_kib": 39.08203125,
+        "count_diff": 17
+      },
+      {
+        "file": "<redacted-repo-root>/.venv/lib/python3.12/site-packages/matplotlib/colors.py",
+        "line": 1288,
+        "size_diff_kib": 32.125,
+        "count_diff": 904
+      }
+    ],
+    "peak_rss_unit_correction": "First run recorded Darwin ru_maxrss bytes as if KiB then multiplied by 1024; corrected by /1024. Current RSS comes from libproc.proc_pid_rusage and is unaffected."
+  },
+  "resources": {
+    "figure_released_after_gc": true,
+    "final_matplotlib_objects": {
+      "figure": 0,
+      "figure_canvas_agg": 0,
+      "axes": 0,
+      "quadmesh": 0,
+      "polycollection": 0,
+      "colorbar": 0
+    },
+    "all_checkpoint_matplotlib_objects_zero": true,
+    "final_gc_objects": 163912,
+    "final_gc_garbage": 0
+  },
+  "errors": 0,
+  "state_stability": {
+    "revision_exact": true,
+    "final_view_type": "map",
+    "final_depth": 450.0,
+    "final_colormap": "Spectral",
+    "final_width_cm": 18.0,
+    "final_section_scale_mode": "uniform"
+  },
+  "environment": {
+    "python": "3.12.11",
+    "platform": "darwin"
+  }
+}

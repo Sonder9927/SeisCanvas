@@ -1,0 +1,133 @@
+version = 1
+
+[project]
+name = "Untitled"
+
+[map]
+region = [107, 117, 30, 40]
+projection = "mercator"
+
+[view]
+type = "map"
+
+[colormap]
+name = "RdBu"
+reverse = false
+colorbar_position = "right"
+range_mode = "auto"
+scope = "current_slice"
+symmetric = "auto"
+
+[interpolation]
+method = "linear"
+spacing = "auto"
+extrapolate = false
+
+[smoothing]
+enabled = false
+
+[mask]
+method = "auto"
+
+[style]
+font_family = "Helvetica"
+font_size = 9
+axis_label_size = 9
+tick_label_size = 8
+colorbar_label_size = 9
+colorbar_tick_size = 8
+annotation_size = 8
+title_size = 10
+axis_line_width = 0.8
+major_tick_width = 0.6
+minor_tick_width = 0.35
+major_tick_length = 3.0
+minor_tick_length = 1.6
+tick_label_pad = 3.0
+axis_label_pad = 5.0
+grid_line_width = 0.45
+grid_alpha = 0.62
+colorbar_outline_width = 0.5
+colorbar_width_cm = 0.43
+colorbar_length_ratio = 0.78
+colorbar_gap_cm = 0.50
+colorbar_label_pad = 5.0
+title_pad = 5.0
+section_line_width = 1.0
+section_marker_size = 15.0
+tick_target = 5
+show_minor_ticks = true
+background = "white"
+
+[section_color_scale]
+mode = "uniform"
+
+[layout]
+width_cm = 18.0
+width_unit = "cm"
+aspect = "auto"
+
+[export]
+directory = "figures"
+format = "pdf"
+dpi = 300
+
+[[layers]]
+id = "ocean"
+type = "ocean"
+source = "auto"
+visible = true
+
+[[layers]]
+id = "land"
+type = "land"
+source = "auto"
+visible = true
+
+[[layers]]
+id = "lake"
+type = "lake"
+source = "auto"
+visible = true
+color = "#9ecae1"
+edgecolor = "#808080"
+linewidth = 0.3
+linestyle = "solid"
+
+[[layers]]
+id = "coastline"
+type = "coastline"
+source = "auto"
+visible = true
+color = "#454545"
+linewidth = 0.5
+linestyle = "solid"
+
+[[layers]]
+id = "boundary_country"
+name = "国界"
+type = "boundary"
+admin_level = "country"
+source = "auto"
+visible = false
+color = "#777777"
+linewidth = 0.35
+linestyle = "dashed"
+
+[[layers]]
+id = "boundary_admin1"
+name = "行政区划"
+type = "boundary"
+admin_level = "admin1"
+source = "auto"
+visible = false
+color = "#999999"
+linewidth = 0.25
+linestyle = "dashed"
+
+[[layers]]
+id = "topography"
+type = "topography"
+source = "auto"
+visible = false
+colormap = "Greys"

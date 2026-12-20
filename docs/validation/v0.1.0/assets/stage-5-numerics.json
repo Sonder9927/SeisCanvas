@@ -1,0 +1,63 @@
+{
+  "fft": {
+    "csv_netcdf_max_abs_diff": 4.999556324492005e-11,
+    "csv_node_max_abs_error": 2.4492408101650653e-11,
+    "netcdf_node_max_abs_error": 0.0,
+    "independent_trilinear_max_abs_diff": 1.7763568394002505e-15,
+    "max_overshoot_beyond_local_stencil": 0.0,
+    "target_grid_checked_cells": 24,
+    "target_grid_max_abs_error": 8.881784197001252e-16
+  },
+  "mcmc": {
+    "node_max_abs_error": 2.425704082043012e-11,
+    "voigt_relation_max_abs_error": 9.302514314413202e-11,
+    "anisotropy_relation_max_abs_error": 2.8523475803510223e-09
+  },
+  "tpwt": {
+    "node_abs_error": 2.5193180874794052e-12,
+    "shape": [
+      12,
+      21,
+      23
+    ],
+    "lon_axis_exact_to_expected": true,
+    "lat_axis_exact_to_expected": true,
+    "unique_lon_steps": [
+      0.5,
+      0.75
+    ],
+    "unique_lat_steps": [
+      0.5,
+      0.75
+    ],
+    "combined_max_abs_diff": 0.0,
+    "combined_ref_max_abs_diff": 0.0,
+    "wrapped_max_abs_diff": 0.0,
+    "wrapped_ref_max_abs_diff": 0.0
+  },
+  "control": {
+    "reference_values": [
+      4.45,
+      4.5,
+      4.55
+    ],
+    "reference_max_abs_error": 0.0,
+    "absolute_114_35_100": 4.54,
+    "relative_114_35_100": 0.8888888888888897,
+    "interpolated_113.25_35.25_125": 4.55
+  },
+  "hole": {
+    "nan_node_count": 9,
+    "center_nan": true,
+    "finite_cells_in_render_grid": 55296
+  },
+  "section": {
+    "total_km": 704.6565973841055,
+    "geod_wgs84_km": 704.6565973841055,
+    "total_abs_error_km": 0.0,
+    "samples": 201,
+    "n_depth_levels": 9,
+    "finite_samples": 1809,
+    "reversed_max_abs_diff": 3.552713678800501e-15
+  }
+}

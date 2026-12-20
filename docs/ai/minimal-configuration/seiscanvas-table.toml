@@ -1,0 +1,8 @@
+# Standard column names.  A table has no embedded metadata, so the necessary
+# science declarations are explicit; plotting defaults are still omitted.
+[[models]]
+path = "data/velocity-table.csv"
+units = { depth = "km", vs = "km/s" }
+representation = "absolute"
+crs = "EPSG:4326"
+depth_positive = "down"

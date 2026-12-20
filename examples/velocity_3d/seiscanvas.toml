@@ -1,0 +1,51 @@
+# SYNTHETIC 3-D velocity example (not observations).
+version = 1
+
+[project]
+name = "3-D velocity slices — synthetic example"
+
+[map]
+region = [0.0, 2.0, 0.0, 2.0]
+projection = "mercator"
+
+[view]
+type = "map"
+model = "velocity_3d"
+parameter = "vs"
+depth = 10.0
+mode = "absolute"
+
+[colormap]
+name = "coolwarm"
+
+[section]
+start = [0.2, 0.2]
+end = [1.8, 1.8]
+depth_range = [0.0, 10.0]
+samples = 101
+
+[[layers]]
+id = "coastline"
+type = "coastline"
+source = "auto"
+resolution = "50m"
+
+[[layers]]
+id = "stations"
+type = "station"
+path = "stations.csv"
+header = true
+delimiter = "comma"
+show_labels = true
+
+[[models]]
+id = "velocity_3d"
+name = "Synthetic 3-D velocity (example)"
+format = "table"
+path = "model.csv"
+header = true
+delimiter = "comma"
+units = { depth = "km", vs = "km/s" }
+representation = "absolute"
+crs = "EPSG:4326"
+depth_positive = "down"

@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-18",
+  "version": "0.1.0",
+  "baseline_commit": "c19f0c3",
+  "design_baseline_sha256": "90982969ed95ff5f36624f94f2d0c95df25394ab3c4dfc89c54cd1bd643c244b",
+  "synthetic_sha256_files_ok": 24,
+  "synthetic_sha256_files_total": 24,
+  "python": {
+    "command": "uv run pytest -q",
+    "passed": 271,
+    "skipped": 2,
+    "seconds": 60.38
+  },
+  "ruff": "All checks passed! (src tests and final_validation scripts)",
+  "frontend": {
+    "typecheck": "passed",
+    "vitest": {
+      "tests": 12,
+      "files": 2,
+      "ms": 74
+    },
+    "e2e": {
+      "instances": 36,
+      "seconds": 150
+    },
+    "bundle_js": "index-BxCI3wpv.js",
+    "bundle_css": "index-BOc_7zR5.css"
+  },
+  "packaging": {
+    "command": "SEISCANVAS_RUN_PACKAGING=1 uv run pytest tests/packaging -q",
+    "passed": 2,
+    "seconds": 54.79
+  },
+  "uv_build": {
+    "wheel": "dist/seiscanvas-0.1.0-py3-none-any.whl",
+    "sdist": "dist/seiscanvas-0.1.0.tar.gz",
+    "success": true
+  },
+  "docs_links_missing": [],
+  "unexecuted": [
+    "FV-4 GitHub-hosted Windows/Linux runners",
+    "real TPWT/FFT/MCMC data acceptance",
+    "complete CPT/seis assets"
+  ],
+  "published": false,
+  "pushed": false,
+  "tagged": false
+}

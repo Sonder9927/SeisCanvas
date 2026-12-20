@@ -1,0 +1,44 @@
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+/dist/
+/build/
+
+# Frontend development artifacts (the built web assets under src/ are committed).
+frontend/node_modules/
+frontend/test-results/
+frontend/playwright-report/
+frontend/blob-report/
+
+.DS_Store
+.coverage
+coverage.xml
+.seiscanvas/
+
+# Private research inputs, archives and backups stay local (never committed/packaged).
+# These root-level safeguards cover generic private/research directory names and
+# archive/backup variants; tracked geographic zip assets under src/ are unaffected.
+/private*/
+/research*/
+/*SeisCanvas*/
+/*.zip
+/*.zip.*
+/*.7z
+/*.rar
+/*.tar
+/*.tar.*
+/*.bak
+
+# Generated deterministic synthetic fixtures (regenerate with scripts/generate_synthetic_fixtures.py)
+/tests/fixtures/synthetic/data/fft.csv
+/tests/fixtures/synthetic/data/fft.nc
+/tests/fixtures/synthetic/data/mcmc.csv
+/tests/fixtures/synthetic/data/synthetic_terrain.nc
+/tests/fixtures/synthetic/data/tpwt/combined.csv
+/tests/fixtures/synthetic/data/tpwt/wrapped.csv
+/tests/fixtures/synthetic/data/tpwt/f*.dat

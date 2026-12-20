@@ -1,0 +1,77 @@
+{
+  "timestamp_utc": "2026-12-17T15:27:32Z",
+  "python": "3.12.11",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "model": {
+    "lon": 33,
+    "lat": 33,
+    "depth": 15,
+    "rows": 16335
+  },
+  "region": [
+    0.0,
+    10.0,
+    0.0,
+    10.0
+  ],
+  "basemap": {
+    "status": "coordinate_frame_only",
+    "reason": "no_local_resource"
+  },
+  "warmup": 2,
+  "cold_load_s": 0.06059549993369728,
+  "cold_first_preview_s": 0.9708644580096006,
+  "warm_map": {
+    "n": 20,
+    "min_s": 0.926792333018966,
+    "median_s": 0.943884062464349,
+    "p95_s": 0.9690856250235811,
+    "max_s": 0.9776047089835629,
+    "mean_s": 0.9470050020841881
+  },
+  "native_slice": {
+    "n": 20,
+    "min_s": 0.01443787501193583,
+    "median_s": 0.014552312553860247,
+    "p95_s": 0.014652541955001652,
+    "max_s": 0.014802917023189366,
+    "mean_s": 0.01456573120667599
+  },
+  "colormap_resolve": {
+    "n": 20,
+    "min_s": 5.0083035603165627e-05,
+    "median_s": 5.0833041314035654e-05,
+    "p95_s": 5.320901982486248e-05,
+    "max_s": 5.3333002142608166e-05,
+    "mean_s": 5.111680366098881e-05
+  },
+  "colormap_change_plus_map": {
+    "n": 8,
+    "min_s": 0.9371987080667168,
+    "median_s": 0.9442881250288337,
+    "p95_s": 0.9597677079727873,
+    "max_s": 0.9597677079727873,
+    "mean_s": 0.9457361614040565
+  },
+  "section_201": {
+    "n": 20,
+    "min_s": 0.08164995803963393,
+    "median_s": 0.08362862502690405,
+    "p95_s": 0.1083250839728862,
+    "max_s": 0.13143008307088166,
+    "mean_s": 0.08837501041707582
+  },
+  "peak_rss_mib": 276.203125,
+  "targets": {
+    "warm_map_s": 1.0,
+    "native_slice_s": 0.5,
+    "colormap_resolve_s": 0.3,
+    "section_201_s": 1.0
+  },
+  "notes": [
+    "No terrain was downloaded or used; default basemap is coordinate_frame_only.",
+    "cold_first_preview_s includes lazy scientific/rendering imports in this process.",
+    "wall-clock on this machine only; not a cross-platform or real-data claim."
+  ]
+}

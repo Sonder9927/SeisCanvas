@@ -1,0 +1,8 @@
+# Non-standard headers require an explicit, confirmed column mapping.
+[[models]]
+path = "data/velocity-table-nonstandard.csv"
+columns = { stlo = "longitude", stla = "latitude", z = "depth", phv = "vs" }
+units = { depth = "km", vs = "km/s" }
+representation = "absolute"
+crs = "EPSG:4326"
+depth_positive = "down"

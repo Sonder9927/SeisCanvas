@@ -1,0 +1,56 @@
+# SYNTHETIC Moho partition example (not observations).
+version = 1
+
+[project]
+name = "Moho partition example — crust/mantle (synthetic)"
+
+[view]
+type = "section"
+model = "velocity"
+parameter = "vs"
+depth = 10
+mode = "absolute"
+
+[section]
+start = [0.25, 0.4]
+end = [2.75, 2.6]
+depth_range = [0, 30]
+samples = 81
+
+[section_color_scale]
+mode = "split_moho"
+moho_model = "moho"
+moho_variable = "moho_depth"
+
+[section_color_scale.upper]
+name = "RdBu"
+range_mode = "auto"
+symmetric = false
+colorbar_label = "Crust · vs (km/s)"
+
+[section_color_scale.lower]
+name = "coolwarm"
+range_mode = "auto"
+symmetric = false
+colorbar_label = "Mantle · vs (km/s)"
+
+[[models]]
+id = "velocity"
+name = "Synthetic 3-D velocity"
+path = "data/velocity.nc"
+depth_datum = "sea_level"
+
+[[models]]
+id = "moho"
+name = "Synthetic Moho surface"
+path = "data/moho.csv"
+format = "table"
+header = true
+delimiter = "comma"
+columns = { longitude = "longitude", latitude = "latitude", depth = "moho_depth" }
+units = { moho_depth = "km" }
+representation = "absolute"
+crs = "EPSG:4326"
+quantity = "moho_depth"
+depth_datum = "sea_level"
+depth_positive = "down"

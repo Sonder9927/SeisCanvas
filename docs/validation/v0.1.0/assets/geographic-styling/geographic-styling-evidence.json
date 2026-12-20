@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-20",
+  "source": "SeisCanvas-Synthetic-Validation/seiscanvas.toml (synthetic, not real tomography)",
+  "dpi": 300,
+  "image": {
+    "width_px": 2126,
+    "height_px": 2194,
+    "dpi": 300,
+    "pixel_origin": "top-left"
+  },
+  "scientific": {
+    "model": "fft",
+    "parameter": "vs",
+    "depth": 300.0,
+    "mode": "relative",
+    "colormap": "RdBu",
+    "terrain_colormap": "Greys",
+    "terrain_hillshade": true
+  },
+  "styles": [
+    {
+      "id": "topography",
+      "type": "topography",
+      "visible": true,
+      "color": null,
+      "linewidth": null,
+      "linestyle": null,
+      "edgecolor": null,
+      "halo": null,
+      "colormap": "Greys",
+      "hillshade": true,
+      "zorder": null
+    },
+    {
+      "id": "coastline",
+      "type": "coastline",
+      "visible": true,
+      "color": "#454545",
+      "linewidth": 0.5,
+      "linestyle": "solid",
+      "edgecolor": null,
+      "halo": null,
+      "colormap": null,
+      "hillshade": null,
+      "zorder": null
+    },
+    {
+      "id": "stations",
+      "type": "station",
+      "visible": false,
+      "color": "#0f766e",
+      "linewidth": null,
+      "linestyle": null,
+      "edgecolor": null,
+      "halo": null,
+      "colormap": null,
+      "hillshade": null,
+      "zorder": null
+    },
+    {
+      "id": "faults",
+      "type": "fault",
+      "visible": true,
+      "color": "#000000",
+      "linewidth": 0.85,
+      "linestyle": "solid",
+      "edgecolor": null,
+      "halo": false,
+      "colormap": null,
+      "hillshade": null,
+      "zorder": null
+    },
+    {
+      "id": "lake",
+      "type": "lake",
+      "visible": true,
+      "color": "#9ecae1",
+      "linewidth": 0.3,
+      "linestyle": "solid",
+      "edgecolor": "#808080",
+      "halo": null,
+      "colormap": null,
+      "hillshade": null,
+      "zorder": null
+    },
+    {
+      "id": "boundary_country",
+      "type": "boundary",
+      "visible": true,
+      "color": "#777777",
+      "linewidth": 0.35,
+      "linestyle": "dashed",
+      "edgecolor": null,
+      "halo": null,
+      "colormap": null,
+      "hillshade": null,
+      "zorder": null
+    },
+    {
+      "id": "boundary_admin1",
+      "type": "boundary",
+      "visible": true,
+      "color": "#999999",
+      "linewidth": 0.25,
+      "linestyle": "dashed",
+      "edgecolor": null,
+      "halo": null,
+      "colormap": null,
+      "hillshade": null,
+      "zorder": null
+    }
+  ],
+  "exports": {
+    "png": {
+      "file": "synthetic-rdbu-greys-fault-light.png",
+      "bytes": 323699,
+      "sha256": "39a8a73d2174adbd084c5a473063008c433efdb4fe683c827af43c038b4431a5"
+    },
+    "pdf": {
+      "file": "synthetic-rdbu-greys-fault-light.pdf",
+      "bytes": 124930,
+      "sha256": "22092554d0d59acb08f918970118bf22398e4b10d4dac51320660cc356fb48b9"
+    },
+    "svg": {
+      "file": "synthetic-rdbu-greys-fault-light.svg",
+      "bytes": 210852,
+      "sha256": "5233b7138b330e1c9642530edaaf90c8d559332395d27aa021cf0e9ab43d141d"
+    }
+  },
+  "metadata_equal_across_png_pdf_svg": true,
+  "svg_stroke_color_counts": {
+    "#454545": 1,
+    "#000000": 2,
+    "#777777": 0,
+    "#999999": 49,
+    "#808080": 1
+  },
+  "pdf_cairo_styles": {
+    "stroke_color_counts": {
+      "#cbd5e1": 11,
+      "#334155": 5,
+      "#1e293b": 31,
+      "#808080": 1,
+      "#999999": 31,
+      "#000000": 2,
+      "#111827": 3
+    },
+    "stroke_width_counts": {
+      "0.45": 11,
+      "0.8": 4,
+      "0.6": 18,
+      "0.35": 15,
+      "0.3": 1,
+      "0.25": 31,
+      "0.85": 2,
+      "1": 1,
+      "0.5": 1
+    }
+  },
+  "pdf_raster_vs_png": {
+    "same_size": true,
+    "mean_abs_channel_difference": 0.776
+  },
+  "contrast_on_white": {
+    "coastline": 9.59,
+    "fault": 21.0,
+    "country": 4.48,
+    "admin1": 2.85,
+    "lake_edge": 3.95
+  },
+  "pt_to_px_at_dpi": {
+    "0.25": 1.04,
+    "0.30": 1.25,
+    "0.35": 1.46,
+    "0.50": 2.08,
+    "0.85": 3.54
+  },
+  "optional_halo": {
+    "default": false,
+    "enabled_in_dark_halo_sample": true,
+    "extra_total_width_pt": 0.6
+  },
+  "boundary_hierarchy_sample": {
+    "file": "natural-earth-boundary-hierarchy-east-asia.png",
+    "region": [
+      103.0,
+      127.0,
+      23.0,
+      46.0
+    ],
+    "dpi": 200,
+    "image": {
+      "width_px": 1417,
+      "height_px": 1638,
+      "dpi": 200,
+      "pixel_origin": "top-left"
+    },
+    "visible_types": [
+      "boundary",
+      "coastline",
+      "lake",
+      "land",
+      "ocean"
+    ],
+    "no_model": true
+  }
+}

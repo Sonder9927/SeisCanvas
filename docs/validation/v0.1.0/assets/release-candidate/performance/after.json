@@ -1,0 +1,248 @@
+{
+  "timestamp_utc": "2026-12-18T08:47:40Z",
+  "environment": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "python": "3.12.11",
+    "processor": "arm",
+    "cpu_count": 10
+  },
+  "workloads": {
+    "large-2d": {
+      "source": "large-2d.nc",
+      "shape_lat_lon": [
+        901,
+        1201
+      ],
+      "variables": [
+        "value"
+      ]
+    },
+    "large-3d": {
+      "source": "large-3d.nc",
+      "shape_depth_lat_lon": [
+        61,
+        181,
+        241
+      ],
+      "variables": [
+        "vs"
+      ]
+    },
+    "large-period": {
+      "source": "large-period.nc",
+      "shape_period_lat_lon": [
+        12,
+        181,
+        241
+      ],
+      "variables": [
+        "phase_velocity"
+      ]
+    },
+    "terrain_shape": [
+      201,
+      201
+    ]
+  },
+  "warmup": 2,
+  "samples_per_metric": 20,
+  "cold": {
+    "large-2d": {
+      "load_config_s": 0.0009018329437822104,
+      "load_data_and_state_s": 0.2020186249865219,
+      "first_preview_s": 0.32950920797884464,
+      "first_image_px": [
+        1063,
+        1097
+      ],
+      "first_font": "Helvetica",
+      "first_basemap": "terrain"
+    },
+    "large-3d": {
+      "load_config_s": 0.0007267500041052699,
+      "load_data_and_state_s": 0.03412254201248288,
+      "first_preview_s": 0.3033187090186402,
+      "first_image_px": [
+        1063,
+        1097
+      ],
+      "first_font": "Helvetica",
+      "first_basemap": "terrain"
+    },
+    "large-period": {
+      "load_config_s": 0.0007142500253394246,
+      "load_data_and_state_s": 0.008894541999325156,
+      "first_preview_s": 0.2987027920316905,
+      "first_image_px": [
+        1063,
+        1097
+      ],
+      "first_font": "Helvetica",
+      "first_basemap": "terrain"
+    }
+  },
+  "metrics": {
+    "warm_map_large-2d": {
+      "n": 20,
+      "min_s": 5.00003807246685e-07,
+      "median_s": 5.62518835067749e-07,
+      "p95_s": 9.59029421210289e-07,
+      "max_s": 1.250067725777626e-06
+    },
+    "warm_map_large-3d": {
+      "n": 20,
+      "min_s": 5.00003807246685e-07,
+      "median_s": 5.415058694779873e-07,
+      "p95_s": 6.25033862888813e-07,
+      "max_s": 6.25033862888813e-07
+    },
+    "warm_map_large-period": {
+      "n": 20,
+      "min_s": 4.5797787606716156e-07,
+      "median_s": 5.420297384262085e-07,
+      "p95_s": 6.660120561718941e-07,
+      "max_s": 6.670597940683365e-07
+    },
+    "redraw_no_cache_large-2d": {
+      "n": 20,
+      "min_s": 0.28329137503169477,
+      "median_s": 0.2887126459972933,
+      "p95_s": 0.34894929197616875,
+      "max_s": 0.3533885410288349
+    },
+    "redraw_no_cache_large-3d": {
+      "n": 20,
+      "min_s": 0.296023334027268,
+      "median_s": 0.30101477046264336,
+      "p95_s": 0.36696833395399153,
+      "max_s": 0.3683330829953775
+    },
+    "redraw_no_cache_large-period": {
+      "n": 20,
+      "min_s": 0.29557091707829386,
+      "median_s": 0.2991346669732593,
+      "p95_s": 0.3726124159293249,
+      "max_s": 0.3844760829815641
+    },
+    "depth_switch_native_plus_map": {
+      "n": 20,
+      "min_s": 0.26791083300486207,
+      "median_s": 0.2755476455204189,
+      "p95_s": 0.3386013749986887,
+      "max_s": 0.34588020807132125
+    },
+    "period_switch_native_plus_map": {
+      "n": 20,
+      "min_s": 0.27109179203398526,
+      "median_s": 0.27338591642910615,
+      "p95_s": 0.3355260419193655,
+      "max_s": 0.3419153329450637
+    },
+    "color_change_plus_map": {
+      "n": 20,
+      "min_s": 0.26827195903752,
+      "median_s": 0.2732062294962816,
+      "p95_s": 0.33715733303688467,
+      "max_s": 0.3492355829803273
+    },
+    "drawing_parameter_change_plus_map": {
+      "n": 20,
+      "min_s": 0.26473187503870577,
+      "median_s": 0.27253829198889434,
+      "p95_s": 0.33280879200901836,
+      "max_s": 0.33679079194553196
+    },
+    "slider_drag_30_updates_plus_one_map": {
+      "n": 20,
+      "min_s": 0.2681070410180837,
+      "median_s": 0.27351637493120506,
+      "p95_s": 0.33796212496235967,
+      "max_s": 0.3417015830054879
+    },
+    "slider_drag_30_config_updates_only": {
+      "n": 20,
+      "min_s": 0.00076149997767061,
+      "median_s": 0.0007947710109874606,
+      "p95_s": 0.0008111669449135661,
+      "max_s": 0.0008257080335170031
+    },
+    "section_201_large3d": {
+      "n": 20,
+      "min_s": 0.3322743329918012,
+      "median_s": 0.34179056296125054,
+      "p95_s": 0.4096716659842059,
+      "max_s": 0.4170056249713525
+    },
+    "export_png_300_large3d": {
+      "n": 8,
+      "min_s": 0.4243922079913318,
+      "median_s": 0.42770525004016235,
+      "p95_s": 0.42938762495759875,
+      "max_s": 0.42938762495759875
+    },
+    "export_png_600_large3d": {
+      "n": 8,
+      "min_s": 0.8162852079840377,
+      "median_s": 0.8237367289839312,
+      "p95_s": 0.888566542067565,
+      "max_s": 0.888566542067565
+    },
+    "export_svg_300_large3d": {
+      "n": 8,
+      "min_s": 0.413848124910146,
+      "median_s": 0.4198208954767324,
+      "p95_s": 0.49176637502387166,
+      "max_s": 0.49176637502387166
+    },
+    "map_grid_large-2d": [
+      240,
+      240
+    ],
+    "map_grid_large-3d": [
+      240,
+      240
+    ],
+    "map_grid_large-period": [
+      240,
+      240
+    ]
+  },
+  "notes": [
+    "All inputs are deterministic synthetic NetCDF files in ignored .cache/rc4-large; no real data, no network.",
+    "Cold times use a fresh ProjectState per workload; Python package imports and font cache may already be warm from the runner.",
+    "Warm timings exclude Python process startup/import; first render per workload is recorded separately.",
+    "warm_map_* measures an identical-config cache hit when cache_counters exist; redraw_no_cache_* clears both caches before every sample for comparison with the pre-cache baseline.",
+    "Depth/period switches alternate native levels: 300/310 km and 40/60 s.",
+    "Config change metrics include update_config(reload/validate) + full render_map.",
+    "Slider burst differs from per-step rendering by applying 30 config updates and one final preview (UI debounce semantics).",
+    "Exports call render_export_bytes directly (same figure builders as preview) with no network/browser paint."
+  ],
+  "cache_counters": {
+    "large-2d": {
+      "map_render_hits": 22,
+      "map_render_misses": 22,
+      "map_prep_hits": 0,
+      "map_prep_misses": 22,
+      "map_prep_entries": 1,
+      "map_prep_cache_limit": 4
+    },
+    "large-3d": {
+      "map_render_hits": 22,
+      "map_render_misses": 110,
+      "map_prep_hits": 86,
+      "map_prep_misses": 24,
+      "map_prep_entries": 3,
+      "map_prep_cache_limit": 4
+    },
+    "large-period": {
+      "map_render_hits": 22,
+      "map_render_misses": 44,
+      "map_prep_hits": 21,
+      "map_prep_misses": 23,
+      "map_prep_entries": 2,
+      "map_prep_cache_limit": 4
+    }
+  },
+  "peak_rss_mib": 1395.359375
+}

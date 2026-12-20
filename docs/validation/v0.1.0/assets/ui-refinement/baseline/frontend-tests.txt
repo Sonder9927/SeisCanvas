@@ -1,0 +1,15 @@
+
+> seiscanvas-frontend@0.1.0 test
+> vitest run
+
+
+ RUN  v5.1.2 <redacted-repo-root>/frontend
+
+ ✓ src/format.test.ts (3 tests) 3ms
+ ✓ src/geometry.test.ts (9 tests) 5ms
+
+ Test Files  2 passed (2)
+      Tests  12 passed (12)
+   Start at  12:11:28
+   Duration  132ms (import 39%, transform 24%, tests 19%, worker 17%, environment 1%)
+

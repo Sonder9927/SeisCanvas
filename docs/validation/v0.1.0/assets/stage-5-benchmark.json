@@ -1,0 +1,110 @@
+{
+  "timestamp_utc": "2026-12-18T03:02:24Z",
+  "python": "3.12.11",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "project": "SeisCanvas-Synthetic-Validation/seiscanvas.toml",
+  "shape_depth_lat_lon": [
+    9,
+    33,
+    33
+  ],
+  "region": [
+    107.0,
+    117.0,
+    30.0,
+    40.0
+  ],
+  "basemap_terrain_on": "terrain",
+  "basemap_terrain_off": "coordinate_frame_only",
+  "warmup": 2,
+  "samples_per_metric": 20,
+  "cold_load_s": 0.07971854193601757,
+  "cold_first_preview_s": 0.4268322919961065,
+  "warm_map_terrain_on": {
+    "n": 20,
+    "min_s": 0.2977565419860184,
+    "median_s": 0.3010985624860041,
+    "p95_s": 0.35919070802628994,
+    "max_s": 0.3749143750173971,
+    "mean_s": 0.31021555835031905
+  },
+  "warm_map_terrain_off": {
+    "n": 20,
+    "min_s": 0.18907154200132936,
+    "median_s": 0.19339160446543247,
+    "p95_s": 0.2442768750479445,
+    "max_s": 0.24887891695834696,
+    "mean_s": 0.20165973330731504
+  },
+  "native_slice_300km": {
+    "n": 20,
+    "min_s": 0.001854000031016767,
+    "median_s": 0.0019216459477320313,
+    "p95_s": 0.002378083998337388,
+    "max_s": 0.0033881249837577343,
+    "mean_s": 0.0020510000991635024
+  },
+  "depth_change_plus_map": {
+    "n": 20,
+    "min_s": 0.2933702089358121,
+    "median_s": 0.30508947907947004,
+    "p95_s": 0.3278382080607116,
+    "max_s": 0.35658662498462945,
+    "mean_s": 0.3095884646580089
+  },
+  "color_change_plus_map": {
+    "n": 20,
+    "min_s": 0.2945405839709565,
+    "median_s": 0.29960625001695007,
+    "p95_s": 0.3188957499805838,
+    "max_s": 0.3596915409434587,
+    "mean_s": 0.3033173062838614
+  },
+  "section_201": {
+    "n": 20,
+    "min_s": 0.12239991698879749,
+    "median_s": 0.12459812499582767,
+    "p95_s": 0.18049254198558629,
+    "max_s": 0.1809243329335004,
+    "mean_s": 0.13367538334568962
+  },
+  "http_warm_preview": {
+    "n": 10,
+    "min_s": 0.3001450840383768,
+    "median_s": 0.30217029148479924,
+    "p95_s": 0.3602870419854298,
+    "max_s": 0.3602870419854298,
+    "mean_s": 0.30757945420918986
+  },
+  "http_color_change_plus_preview": {
+    "n": 10,
+    "min_s": 0.30506966705434024,
+    "median_s": 0.3212317079305649,
+    "p95_s": 0.38538954104296863,
+    "max_s": 0.38538954104296863,
+    "mean_s": 0.3298486958141439
+  },
+  "http_section": {
+    "n": 10,
+    "min_s": 0.1373519579647109,
+    "median_s": 0.14275779156014323,
+    "p95_s": 0.2166679590009153,
+    "max_s": 0.2166679590009153,
+    "mean_s": 0.14973952500149607
+  },
+  "peak_rss_mib": 383.390625,
+  "targets": {
+    "warm_map_s": 1.0,
+    "slice_change_s": 0.5,
+    "color_change_s": 0.3,
+    "section_201_s": 1.0
+  },
+  "notes": [
+    "Synthetic FFT + synthetic terrain/stations/faults; no real data, no network.",
+    "Warm timings exclude Python process startup and first-use imports (cold_* record those).",
+    "Terrain-on includes the synthetic file-backed topography; terrain-off hides that layer only.",
+    "Depth change uses alternating 300/350 km native levels; color change alternates coolwarm/RdBu with fixed range.",
+    "http_* use FastAPI TestClient and include request/response serialization, not browser paint."
+  ]
+}

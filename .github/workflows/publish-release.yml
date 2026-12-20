@@ -1,0 +1,84 @@
+name: Publish v0.1.0 GitHub Release
+
+"on":
+  push:
+    tags: ["v0.1.0"]
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: astral-sh/setup-uv@v5
+
+      - name: Build final distribution
+        run: uv build
+
+      - name: Prepare checksums and release assets
+        run: |
+          set -euo pipefail
+          cd dist
+          sha256sum seiscanvas-0.1.0-py3-none-any.whl seiscanvas-0.1.0.tar.gz > SHA256SUMS
+          sha256sum -c SHA256SUMS
+          cp ../docs/release-notes/v0.1.0.md RELEASE_NOTES.md
+          cp ../docs/release-notes/v0.1.0.zh-CN.md RELEASE_NOTES.zh-CN.md
+          cp ../docs/validation/v0.1.0/RELEASE-VALIDATION.md RELEASE-VALIDATION.md
+          { cat RELEASE_NOTES.md; printf '\n\n---\n\n'; cat RELEASE_NOTES.zh-CN.md; } > release-body.md
+
+      - name: Replace existing Release and upload cleaned assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release delete "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --yes
+          fi
+          gh release create "$GITHUB_REF_NAME" \
+            dist/seiscanvas-0.1.0-py3-none-any.whl \
+            dist/seiscanvas-0.1.0.tar.gz \
+            dist/SHA256SUMS \
+            dist/RELEASE_NOTES.md \
+            dist/RELEASE_NOTES.zh-CN.md \
+            dist/RELEASE-VALIDATION.md \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "SeisCanvas v0.1.0" \
+            --notes-file dist/release-body.md \
+            --latest
+
+      - name: Purge legacy Actions runs, artifacts and caches
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          # Remove artifacts from the pre-rewrite history (identified by head SHA).
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=100" \
+            --jq '.artifacts[] | [.id, .workflow_run.head_sha] | @tsv' |
+          while IFS=$'\t' read -r artifact_id head_sha; do
+            if [ -n "$artifact_id" ] && [ "$head_sha" != "$GITHUB_SHA" ]; then
+              gh api -X DELETE "repos/$GITHUB_REPOSITORY/actions/artifacts/$artifact_id" --silent || true
+            fi
+          done
+          # Remove workflow runs (and logs) from the pre-rewrite history.
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs?per_page=100" \
+            --jq '.workflow_runs[] | [.id, .head_sha] | @tsv' |
+          while IFS=$'\t' read -r run_id head_sha; do
+            if [ -n "$run_id" ] && [ "$head_sha" != "$GITHUB_SHA" ]; then
+              gh api -X DELETE "repos/$GITHUB_REPOSITORY/actions/runs/$run_id" --silent || true
+            fi
+          done
+          # Dependency caches only; clear all so no pre-rewrite run cache remains.
+          gh api "repos/$GITHUB_REPOSITORY/actions/caches?per_page=100" \
+            --jq '.actions_caches[].id' |
+          while read -r cache_id; do
+            if [ -n "$cache_id" ]; then
+              gh api -X DELETE "repos/$GITHUB_REPOSITORY/actions/caches/$cache_id" --silent || true
+            fi
+          done

@@ -1,0 +1,48 @@
+{
+  "wheel": "seiscanvas-0.1.0-py3-none-any.whl",
+  "wheel_bytes": 2466966,
+  "wheel_sha256": "2bb6808aa2454541907bf89afcd34e97b8b0df6bbab0952f81697f4913edefc8",
+  "python": "3.12.11",
+  "cli": {
+    "version": "seiscanvas 0.1.0",
+    "validate_minimal_netcdf": "Success  Project is valid: seiscanvas-netcdf.toml (schema v1, \nproject='seiscanvas-netcdf', projection=mercator, region=[109.0, 113.0, 29.0, \n33.0], models=1, view='self-described-vs'/'vs')\nNote  Auto-resolved: auto view: model=self-described-vs, variable=vs, \ndepth=100.0, mode=absolute\nNote  Auto-resolved: auto map.region from model self-described-vs: [109.0, \n113.0, 29.0, 33.0]",
+    "help_has_init_validate_web": true
+  },
+  "web": {
+    "minimal_model": "self-described-vs",
+    "minimal_variable": "vs",
+    "minimal_units": "km/s",
+    "basemap_status": "basemap_and_coastline",
+    "builtin_geography_available": true,
+    "preview_image_width_px": 1063,
+    "query_revision": 1,
+    "query_value_status": "ok",
+    "query_in_map": true
+  },
+  "exports": [
+    {
+      "format": "png",
+      "filename": "self-described-vs-vs-d100-absolute.png",
+      "bytes": 42748,
+      "sha256": "532f5551c7762ed2d68a80c4f5588230e28a6922fbe8a5519da5fc6919cdfcf9",
+      "width_px": 1063,
+      "height_px": 1054
+    },
+    {
+      "format": "pdf",
+      "filename": "self-described-vs-vs-d100-absolute.pdf",
+      "bytes": 147338,
+      "sha256": "313715f7c5fe7a88cd3d3c6bb5492a1af780015ebf96975ff2ca708a91ca3e80",
+      "width_px": 1063,
+      "height_px": 1054
+    },
+    {
+      "format": "svg",
+      "filename": "self-described-vs-vs-d100-absolute.svg",
+      "bytes": 348696,
+      "sha256": "5d3c2610378f410a5a7ef0983e57435b9ed16125ab7f005257bf6c3fcf8932a1",
+      "width_px": 1063,
+      "height_px": 1054
+    }
+  ]
+}

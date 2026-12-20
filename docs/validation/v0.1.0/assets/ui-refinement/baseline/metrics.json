@@ -1,0 +1,127 @@
+{
+  "viewport": [
+    1280,
+    800
+  ],
+  "titlebar": {
+    "x": 0,
+    "y": 0,
+    "w": 1280,
+    "h": 46
+  },
+  "quickbar": {
+    "x": 258,
+    "y": 46,
+    "w": 706,
+    "h": 68
+  },
+  "left": {
+    "x": 0,
+    "y": 46,
+    "w": 252,
+    "h": 754
+  },
+  "right": {
+    "x": 970,
+    "y": 46,
+    "w": 310,
+    "h": 754
+  },
+  "center": {
+    "x": 258,
+    "y": 46,
+    "w": 706,
+    "h": 754
+  },
+  "canvas": {
+    "x": 268,
+    "y": 122,
+    "w": 686,
+    "h": 644
+  },
+  "statusbar": {
+    "x": 258,
+    "y": 771,
+    "w": 706,
+    "h": 29
+  },
+  "titlebarChildren": [
+    {
+      "text": "↶",
+      "label": null
+    },
+    {
+      "text": "↷",
+      "label": null
+    },
+    {
+      "text": "应用",
+      "label": null
+    },
+    {
+      "text": "保存",
+      "label": null
+    },
+    {
+      "text": "打开",
+      "label": null
+    },
+    {
+      "text": "另存为",
+      "label": null
+    },
+    {
+      "text": "导出",
+      "label": null
+    },
+    {
+      "text": "主题：跟随系统",
+      "label": null
+    },
+    {
+      "text": "◧",
+      "label": "折叠模型面板"
+    },
+    {
+      "text": "◨",
+      "label": "折叠属性面板"
+    }
+  ],
+  "quickbarChildren": [
+    {
+      "text": "模型（未选择）SYNTHETIC FFT P/SSYNTHETIC MCMC multi-param",
+      "class": "quick-control"
+    },
+    {
+      "text": "变量（无）vpvs",
+      "class": "quick-control"
+    },
+    {
+      "text": "深度100 km150 km200 km250 km300 km350 km400 km450 km",
+      "class": "quick-control"
+    },
+    {
+      "text": "绝对值相对值",
+      "class": "quick-segment"
+    },
+    {
+      "text": "MapSectionSplit",
+      "class": "quick-segment"
+    },
+    {
+      "text": "选 A选 A′",
+      "class": "quick-segment"
+    }
+  ],
+  "scroll": {
+    "sw": 1280,
+    "cw": 1280,
+    "sh": 800,
+    "ch": 800
+  },
+  "inspectorVisibleText": "色标\n\n白名单来自已安装的 cmap registry；色带与真实注册表一致。\n\nRdBu\n\n白名单未核实项（未提供，不冒充）：seis\n\n反转色带\n范围模式\nauto\nminmax\npercentile\nfixed\n统计域 scope\ncurrent_slice\nmodel\n对称\nauto\ntrue\nfalse\n色标最小值\n色标最大值\n中心 center\n显示色条\n色条位置\n右\n左\n上（水平）\n下（水平）\n色条标签（空=变量与单位）\n色条刻度（逗号分隔，空=自动）\n当前\n-5.000000 … 5.000000\n有效/缺测\n17424 / 40176\n范围外\n低 0 · 高 0\ncode\ncolorbrewer:RdBu\n导入 CPT 文件",
+  "colors": {
+    "bg": "#eef2f7",
+    "accent": "#2563eb"
+  }
+}

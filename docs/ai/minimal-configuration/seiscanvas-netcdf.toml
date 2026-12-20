@@ -1,0 +1,3 @@
+# General 3-D velocity: all science metadata is in the NetCDF file.
+[[models]]
+path = "data/self-described-vs.nc"

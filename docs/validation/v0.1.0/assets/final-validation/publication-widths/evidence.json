@@ -1,0 +1,2582 @@
+{
+  "generated_by": "scripts/final_validation_publication_widths.py",
+  "dpi": 300,
+  "widths_cm": [
+    8.5,
+    12.0,
+    17.5
+  ],
+  "suite": "SeisCanvas-Synthetic-Validation (unchanged temp copy)",
+  "cases": {
+    "8.5cm": {
+      "two-d-map": {
+        "width_cm_requested": 8.5,
+        "target": "map",
+        "model_id": "hole",
+        "variable": "value",
+        "representation": "absolute",
+        "mode": "absolute",
+        "level": null,
+        "image": {
+          "width_px": 1004,
+          "height_px": 827,
+          "dpi": 300,
+          "pixel_origin": "top-left"
+        },
+        "axes_bbox_px": {
+          "left": 255.0,
+          "top": 149.60548195781416,
+          "right": 614.0,
+          "bottom": 587.0
+        },
+        "font": {
+          "requested": "Helvetica",
+          "resolved": "Helvetica",
+          "substituted": false
+        },
+        "visible_xticklabels": [
+          "108°E",
+          "112°E",
+          "116°E"
+        ],
+        "visible_yticklabels": [
+          "30°N",
+          "32°N",
+          "34°N",
+          "36°N",
+          "38°N",
+          "40°N"
+        ],
+        "font_sizes": {
+          "axis_label": 9.0,
+          "y_axis_label": 9.0,
+          "title": 10.0,
+          "tick_labels": [
+            8.0
+          ],
+          "colorbar_label": 9.0,
+          "colorbar_ticks": [
+            8.0
+          ]
+        },
+        "line_widths": {
+          "spine_widths": {
+            "left": 0.8,
+            "right": 0.8,
+            "top": 0.8,
+            "bottom": 0.8
+          },
+          "major_tick_widths": [
+            0.6
+          ],
+          "grid_widths": [
+            0.45
+          ],
+          "expected": {
+            "axis_line_width": 0.8,
+            "major_tick_width": 0.6,
+            "grid_line_width": 0.45
+          }
+        },
+        "colourbar": {
+          "count": 1,
+          "bars": [
+            {
+              "bbox_px": [
+                673.0551181102362,
+                288.1133969846404,
+                50.7874015748032,
+                341.1677240729049
+              ],
+              "width_cm": 0.43000000000000044,
+              "height_ratio_to_main": 0.7799999999999998,
+              "right_of_main": true,
+              "overlaps_main": false,
+              "inside_figure": true
+            }
+          ],
+          "expected_width_cm": 0.43,
+          "expected_length_ratio": 0.78
+        },
+        "text": {
+          "count": 17,
+          "outside_count": 0,
+          "outside_sample": [],
+          "min_edge_margin_px": 97.52214862448079,
+          "bbox_overlap_pairs_gt2px": 0
+        },
+        "margins_px": {
+          "left": 255.0,
+          "right": 390.0,
+          "bottom": 240.00000000000003,
+          "top": 149.60548195781416
+        },
+        "sha256": {
+          "png": "73cd479dfbb4e54c014ce1588330307dab5417004c7d058682edeccb7e652184",
+          "pdf": "b263cf2709d1fe1144fcee695a80de6fcb6298815582bc2ecee689fb161e50ef",
+          "svg": "d348d928958d742ae94b1f836202ba619d1280ff567d38fea7e18505a3128e99"
+        },
+        "png": {
+          "size_px": [
+            1004,
+            827
+          ],
+          "dpi": [
+            299.9994,
+            299.9994
+          ],
+          "format": "PNG"
+        },
+        "pdf": {
+          "page_size_pt": [
+            240.96,
+            198.48
+          ],
+          "pages": 1,
+          "fonts": [
+            "BFBQMR+Helvetica                     CID TrueType      Identity-H       yes yes yes     17  0"
+          ],
+          "type3": false,
+          "cid_truetype": true,
+          "text_len": 371,
+          "text_sample": [
+            "value (km/s)",
+            "           40°N",
+            "",
+            "           38°N",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "svg": {
+          "width": "240.96pt",
+          "height": "198.48pt",
+          "viewBox": "0 0 240.96 198.48",
+          "text_elements": 15,
+          "image_elements": 2,
+          "has_helvetica_fallback": true,
+          "text_sample": [
+            "108°E",
+            "112°E",
+            "116°E",
+            "Longitude",
+            "30°N",
+            "32°N",
+            "34°N",
+            "36°N"
+          ]
+        },
+        "physical_checks": {
+          "png_width_cm": 8.500533333333333,
+          "png_width_error_cm": 0.0005333333333332746,
+          "pdf_width_cm": 8.500533333333333,
+          "svg_width": "240.96pt",
+          "source_png_width_px_equals_metadata": true
+        }
+      },
+      "period-slice": {
+        "width_cm_requested": 8.5,
+        "target": "map",
+        "model_id": "rayleigh",
+        "variable": "phase_velocity",
+        "representation": "relative",
+        "mode": "relative",
+        "level": 40.0,
+        "image": {
+          "width_px": 1004,
+          "height_px": 810,
+          "dpi": 300,
+          "pixel_origin": "top-left"
+        },
+        "axes_bbox_px": {
+          "left": 255.00000000000006,
+          "top": 149.75755523673058,
+          "right": 613.9999999999999,
+          "bottom": 570.0
+        },
+        "font": {
+          "requested": "Helvetica",
+          "resolved": "Helvetica",
+          "substituted": false
+        },
+        "visible_xticklabels": [
+          "170.0°E",
+          "175.0°E",
+          "180.0°E"
+        ],
+        "visible_yticklabels": [
+          "42.5°S",
+          "40.0°S",
+          "37.5°S",
+          "35.0°S"
+        ],
+        "font_sizes": {
+          "axis_label": 9.0,
+          "y_axis_label": 9.0,
+          "title": 10.0,
+          "tick_labels": [
+            8.0
+          ],
+          "colorbar_label": 9.0,
+          "colorbar_ticks": [
+            8.0
+          ]
+        },
+        "line_widths": {
+          "spine_widths": {
+            "left": 0.8,
+            "right": 0.8,
+            "top": 0.8,
+            "bottom": 0.8
+          },
+          "major_tick_widths": [
+            0.6
+          ],
+          "grid_widths": [
+            0.45
+          ],
+          "expected": {
+            "axis_line_width": 0.8,
+            "major_tick_width": 0.6,
+            "grid_line_width": 0.45
+          }
+        },
+        "colourbar": {
+          "count": 1,
+          "bars": [
+            {
+              "bbox_px": [
+                673.0551181102362,
+                286.22666892395966,
+                50.7874015748032,
+                327.7891069153501
+              ],
+              "width_cm": 0.43000000000000044,
+              "height_ratio_to_main": 0.7799999999999999,
+              "right_of_main": true,
+              "overlaps_main": false,
+              "inside_figure": true
+            }
+          ],
+          "expected_width_cm": 0.43,
+          "expected_length_ratio": 0.78
+        },
+        "text": {
+          "count": 14,
+          "outside_count": 0,
+          "outside_sample": [],
+          "min_edge_margin_px": 73.66959635416671,
+          "bbox_overlap_pairs_gt2px": 0
+        },
+        "margins_px": {
+          "left": 255.00000000000006,
+          "right": 390.0000000000001,
+          "bottom": 240.0,
+          "top": 149.75755523673058
+        },
+        "sha256": {
+          "png": "8cf564e558333dab034a51a5e034b855ba0d2cf7e619963bf6fe8e85944d7b3c",
+          "pdf": "c3b03393119d1396069a242f8da53a0c133950eeec4ce04b6c6e6c4506846054",
+          "svg": "03188c51214985b3bcde284f445b04f685f0db7da5db3ab44514e3a0f775f830"
+        },
+        "png": {
+          "size_px": [
+            1004,
+            810
+          ],
+          "dpi": [
+            299.9994,
+            299.9994
+          ],
+          "format": "PNG"
+        },
+        "pdf": {
+          "page_size_pt": [
+            240.96,
+            194.4
+          ],
+          "pages": 1,
+          "fonts": [
+            "QXLTZD+Helvetica                     CID TrueType      Identity-H       yes yes yes     18  0"
+          ],
+          "type3": false,
+          "cid_truetype": true,
+          "text_len": 391,
+          "text_sample": [
+            "phase_velocity (%) · period 40 s",
+            "                                              5",
+            "",
+            "",
+            "",
+            "",
+            "                                                   phase_velocity (%)",
+            "           35.0°S"
+          ]
+        },
+        "svg": {
+          "width": "240.96pt",
+          "height": "194.4pt",
+          "viewBox": "0 0 240.96 194.4",
+          "text_elements": 14,
+          "image_elements": 2,
+          "has_helvetica_fallback": true,
+          "text_sample": [
+            "170.0°E",
+            "175.0°E",
+            "180.0°E",
+            "Longitude",
+            "42.5°S",
+            "40.0°S",
+            "37.5°S",
+            "35.0°S"
+          ]
+        },
+        "physical_checks": {
+          "png_width_cm": 8.500533333333333,
+          "png_width_error_cm": 0.0005333333333332746,
+          "pdf_width_cm": 8.500533333333333,
+          "svg_width": "240.96pt",
+          "source_png_width_px_equals_metadata": true
+        }
+      },
+      "depth-slice": {
+        "width_cm_requested": 8.5,
+        "target": "map",
+        "model_id": "fft",
+        "variable": "vs",
+        "representation": "relative",
+        "mode": "relative",
+        "level": 300.0,
+        "image": {
+          "width_px": 1004,
+          "height_px": 827,
+          "dpi": 300,
+          "pixel_origin": "top-left"
+        },
+        "axes_bbox_px": {
+          "left": 255.0,
+          "top": 149.60548195781416,
+          "right": 614.0,
+          "bottom": 587.0
+        },
+        "font": {
+          "requested": "Helvetica",
+          "resolved": "Helvetica",
+          "substituted": false
+        },
+        "visible_xticklabels": [
+          "108°E",
+          "112°E",
+          "116°E"
+        ],
+        "visible_yticklabels": [
+          "30°N",
+          "32°N",
+          "34°N",
+          "36°N",
+          "38°N",
+          "40°N"
+        ],
+        "font_sizes": {
+          "axis_label": 9.0,
+          "y_axis_label": 9.0,
+          "title": 10.0,
+          "tick_labels": [
+            8.0
+          ],
+          "colorbar_label": 9.0,
+          "colorbar_ticks": [
+            8.0
+          ]
+        },
+        "line_widths": {
+          "spine_widths": {
+            "left": 0.8,
+            "right": 0.8,
+            "top": 0.8,
+            "bottom": 0.8
+          },
+          "major_tick_widths": [
+            0.6
+          ],
+          "grid_widths": [
+            0.45
+          ],
+          "expected": {
+            "axis_line_width": 0.8,
+            "major_tick_width": 0.6,
+            "grid_line_width": 0.45
+          }
+        },
+        "colourbar": {
+          "count": 1,
+          "bars": [
+            {
+              "bbox_px": [
+                673.0551181102362,
+                288.1133969846404,
+                50.7874015748032,
+                341.1677240729049
+              ],
+              "width_cm": 0.43000000000000044,
+              "height_ratio_to_main": 0.7799999999999998,
+              "right_of_main": true,
+              "overlaps_main": false,
+              "inside_figure": true
+            }
+          ],
+          "expected_width_cm": 0.43,
+          "expected_length_ratio": 0.78
+        },
+        "text": {
+          "count": 18,
+          "outside_count": 0,
+          "outside_sample": [],
+          "min_edge_margin_px": 97.52214862448079,
+          "bbox_overlap_pairs_gt2px": 0
+        },
+        "margins_px": {
+          "left": 255.0,
+          "right": 390.0,
+          "bottom": 240.00000000000003,
+          "top": 149.60548195781416
+        },
+        "sha256": {
+          "png": "6c2b1ba615eff19d4fa602ac780d3fd9ea772f3d7aa6b8872c16cd6fdcb42f65",
+          "pdf": "c41508d38c7329cc79b089ef1e3b9db083942be9abe0dc7ee93bcce913087b4f",
+          "svg": "d03b26c5d0b0231be832e3773c77765d237cee1dda7cdeaa9a12806fe0f9531a"
+        },
+        "png": {
+          "size_px": [
+            1004,
+            827
+          ],
+          "dpi": [
+            299.9994,
+            299.9994
+          ],
+          "format": "PNG"
+        },
+        "pdf": {
+          "page_size_pt": [
+            240.96,
+            198.48
+          ],
+          "pages": 1,
+          "fonts": [
+            "DYQJOS+Helvetica                     CID TrueType      Identity-H       yes yes yes     20  0"
+          ],
+          "type3": false,
+          "cid_truetype": true,
+          "text_len": 511,
+          "text_sample": [
+            "vs (%) · depth 300 km",
+            "           40°N",
+            "                                              5.0",
+            "           38°N",
+            "                                              2.5",
+            "",
+            "",
+            "Latitude                                             vs (%)"
+          ]
+        },
+        "svg": {
+          "width": "240.96pt",
+          "height": "198.48pt",
+          "viewBox": "0 0 240.96 198.48",
+          "text_elements": 18,
+          "image_elements": 3,
+          "has_helvetica_fallback": true,
+          "text_sample": [
+            "108°E",
+            "112°E",
+            "116°E",
+            "Longitude",
+            "30°N",
+            "32°N",
+            "34°N",
+            "36°N"
+          ]
+        },
+        "physical_checks": {
+          "png_width_cm": 8.500533333333333,
+          "png_width_error_cm": 0.0005333333333332746,
+          "pdf_width_cm": 8.500533333333333,
+          "svg_width": "240.96pt",
+          "source_png_width_px_equals_metadata": true
+        }
+      },
+      "vertical-section": {
+        "width_cm_requested": 8.5,
+        "target": "section",
+        "model_id": "fft",
+        "variable": "vs",
+        "representation": "relative",
+        "mode": "relative",
+        "level": null,
+        "image": {
+          "width_px": 1004,
+          "height_px": 609,
+          "dpi": 300,
+          "pixel_origin": "top-left"
+        },
+        "axes_bbox_px": {
+          "left": 255.0,
+          "top": 165.21279282265175,
+          "right": 614.0,
+          "bottom": 369.0
+        },
+        "font": {
+          "requested": "Helvetica",
+          "resolved": "Helvetica",
+          "substituted": false
+        },
+        "visible_xticklabels": [
+          "0",
+          "200",
+          "400",
+          "600"
+        ],
+        "visible_yticklabels": [
+          "100",
+          "200",
+          "300",
+          "400",
+          "500"
+        ],
+        "font_sizes": {
+          "axis_label": 9.0,
+          "y_axis_label": 9.0,
+          "title": 10.0,
+          "tick_labels": [
+            8.0
+          ],
+          "colorbar_label": 9.0,
+          "colorbar_ticks": [
+            8.0
+          ]
+        },
+        "line_widths": {
+          "spine_widths": {
+            "left": 0.8,
+            "right": 0.8,
+            "top": 0.8,
+            "bottom": 0.8
+          },
+          "major_tick_widths": [
+            0.6
+          ],
+          "grid_widths": [
+            0.45
+          ],
+          "expected": {
+            "axis_line_width": 0.8,
+            "major_tick_width": 0.6,
+            "grid_line_width": 0.45
+          }
+        },
+        "colourbar": {
+          "count": 1,
+          "bars": [
+            {
+              "bbox_px": [
+                673.0551181102362,
+                262.41659278950823,
+                50.7874015748032,
+                158.95402159833162
+              ],
+              "width_cm": 0.43000000000000044,
+              "height_ratio_to_main": 0.7799999999999998,
+              "right_of_main": true,
+              "overlaps_main": false,
+              "inside_figure": true
+            }
+          ],
+          "expected_width_cm": 0.43,
+          "expected_length_ratio": 0.78
+        },
+        "text": {
+          "count": 16,
+          "outside_count": 0,
+          "outside_sample": [],
+          "min_edge_margin_px": 113.12945948931838,
+          "bbox_overlap_pairs_gt2px": 0
+        },
+        "margins_px": {
+          "left": 255.0,
+          "right": 390.0,
+          "bottom": 239.99999999999997,
+          "top": 165.21279282265175
+        },
+        "sha256": {
+          "png": "7ef9df04473676252683ec1461ffc26034d3533dad5fc08f44a4f052fa807bc5",
+          "pdf": "5a8af29b553ff8c85ba4d65efc58deaab6935a77cb94aa05245c3c717109d3cf",
+          "svg": "716019f8f515d434ba8c426774f63a4e8c6f214e4c4f5635b556e18dc4649869"
+        },
+        "png": {
+          "size_px": [
+            1004,
+            609
+          ],
+          "dpi": [
+            299.9994,
+            299.9994
+          ],
+          "format": "PNG"
+        },
+        "pdf": {
+          "page_size_pt": [
+            240.96,
+            146.16
+          ],
+          "pages": 1,
+          "fonts": [
+            "HLBOXY+Helvetica                     CID TrueType      Identity-H       yes yes yes     17  0"
+          ],
+          "type3": false,
+          "cid_truetype": true,
+          "text_len": 311,
+          "text_sample": [
+            "vs (%) · A–A′",
+            "             100",
+            "",
+            "",
+            "",
+            "Depth (km)",
+            "                                         5",
+            "             200"
+          ]
+        },
+        "svg": {
+          "width": "240.96pt",
+          "height": "146.16pt",
+          "viewBox": "0 0 240.96 146.16",
+          "text_elements": 16,
+          "image_elements": 2,
+          "has_helvetica_fallback": true,
+          "text_sample": [
+            "0",
+            "200",
+            "400",
+            "600",
+            "Distance (km)",
+            "100",
+            "200",
+            "300"
+          ]
+        },
+        "physical_checks": {
+          "png_width_cm": 8.500533333333333,
+          "png_width_error_cm": 0.0005333333333332746,
+          "pdf_width_cm": 8.500533333333333,
+          "svg_width": "240.96pt",
+          "source_png_width_px_equals_metadata": true
+        }
+      },
+      "split-vertical-section": {
+        "width_cm_requested": 8.5,
+        "target": "section",
+        "model_id": "fft",
+        "variable": "vs",
+        "representation": "relative",
+        "mode": "relative",
+        "level": null,
+        "image": {
+          "width_px": 1004,
+          "height_px": 542,
+          "dpi": 300,
+          "pixel_origin": "top-left"
+        },
+        "axes_bbox_px": {
+          "left": 255.0,
+          "top": 165.42094837333815,
+          "right": 398.0,
+          "bottom": 302.0
+        },
+        "font": {
+          "requested": "Helvetica",
+          "resolved": "Helvetica",
+          "substituted": false
+        },
+        "visible_xticklabels": [
+          "0",
+          "400"
+        ],
+        "visible_yticklabels": [
+          "100",
+          "300",
+          "500"
+        ],
+        "font_sizes": {
+          "axis_label": 9.0,
+          "y_axis_label": 9.0,
+          "title": 10.0,
+          "tick_labels": [
+            8.0
+          ],
+          "colorbar_label": 9.0,
+          "colorbar_ticks": [
+            8.0
+          ]
+        },
+        "line_widths": {
+          "spine_widths": {
+            "left": 0.8,
+            "right": 0.8,
+            "top": 0.8,
+            "bottom": 0.8
+          },
+          "major_tick_widths": [
+            0.6
+          ],
+          "grid_widths": [
+            0.45
+          ],
+          "expected": {
+            "axis_line_width": 0.8,
+            "major_tick_width": 0.6,
+            "grid_line_width": 0.45
+          }
+        },
+        "colourbar": {
+          "count": 2,
+          "bars": [
+            {
+              "bbox_px": [
+                457.0551181102362,
+                255.0236956789328,
+                50.7874015748032,
+                106.53166026879623
+              ],
+              "width_cm": 0.43000000000000044,
+              "height_ratio_to_main": 0.7799999999999999,
+              "right_of_main": true,
+              "overlaps_main": false,
+              "inside_figure": true
+            },
+            {
+              "bbox_px": [
+                672.8425196850394,
+                255.0236956789328,
+                50.7874015748032,
+                106.53166026879623
+              ],
+              "width_cm": 0.43000000000000044,
+              "height_ratio_to_main": 0.7799999999999999,
+              "right_of_main": true,
+              "overlaps_main": false,
+              "inside_figure": true
+            }
+          ],
+          "expected_width_cm": 0.43,
+          "expected_length_ratio": 0.78
+        },
+        "text": {
+          "count": 18,
+          "outside_count": 0,
+          "outside_sample": [],
+          "min_edge_margin_px": 14.710474186669103,
+          "bbox_overlap_pairs_gt2px": 0
+        },
+        "margins_px": {
+          "left": 255.0,
+          "right": 606.0,
+          "bottom": 240.0,
+          "top": 165.42094837333815
+        },
+        "sha256": {
+          "png": "0767cd46e2e7846039a09bfe0eac95dd5a7ffdce6498713c6aedcc8f178ebf45",
+          "pdf": "8654daefb335940f1bf949449a237e6c07d872d3eba37aee13cfca11548bdc70",
+          "svg": "613fea1e9a1a8d747378305d09fbf030ecfb2a0eedd9203c620d91f7652ca6e6"
+        },
+        "png": {
+          "size_px": [
+            1004,
+            542
+          ],
+          "dpi": [
+            299.9994,
+            299.9994
+          ],
+          "format": "PNG"
+        },
+        "pdf": {
+          "page_size_pt": [
+            240.96,
+            130.08
+          ],
+          "pages": 1,
+          "fonts": [
+            "GZSQBO+Helvetica                     CID TrueType      Identity-H       yes yes yes     18  0"
+          ],
+          "type3": false,
+          "cid_truetype": true,
+          "text_len": 290,
+          "text_sample": [
+            "Depth (km)",
+            "                        500     300     100",
+            "                  0",
+            "",
+            "                  400",
+            "  Distance (km)                             vs (%) · A–A′",
+            "",
+            ""
+          ]
+        },
+        "svg": {
+          "width": "240.96pt",
+          "height": "130.08pt",
+          "viewBox": "0 0 240.96 130.08",
+          "text_elements": 14,
+          "image_elements": 3,
+          "has_helvetica_fallback": true,
+          "text_sample": [
+            "0",
+            "400",
+            "Distance (km)",
+            "100",
+            "300",
+            "500",
+            "Depth (km)",
+            "vs (%) · A–A′"
+          ]
+        },
+        "physical_checks": {
+          "png_width_cm": 8.500533333333333,
+          "png_width_error_cm": 0.0005333333333332746,
+          "pdf_width_cm": 8.500533333333333,
+          "svg_width": "240.96pt",
+          "source_png_width_px_equals_metadata": true
+        }
+      }
+    },
+    "12cm": {
+      "two-d-map": {
+        "width_cm_requested": 12.0,
+        "target": "map",
+        "model_id": "hole",
+        "variable": "value",
+        "representation": "absolute",
+        "mode": "absolute",
+        "level": null,
+        "image": {
+          "width_px": 1417,
+          "height_px": 1331,
+          "dpi": 300,
+          "pixel_origin": "top-left"
+        },
+        "axes_bbox_px": {
+          "left": 255.0,
+          "top": 150.41903083964507,
+          "right": 1027.0000000000002,
+          "bottom": 1091.0
+        },
+        "font": {
+          "requested": "Helvetica",
+          "resolved": "Helvetica",
+          "substituted": false
+        },
+        "visible_xticklabels": [
+          "108°E",
+          "110°E",
+          "112°E",
+          "114°E",
+          "116°E"
+        ],
+        "visible_yticklabels": [
+          "30°N",
+          "32°N",
+          "34°N",
+          "36°N",
+          "38°N",
+          "40°N"
+        ],
+        "font_sizes": {
+          "axis_label": 9.0,
+          "y_axis_label": 9.0,
+          "title": 10.0,
+          "tick_labels": [
+            8.0
+          ],
+          "colorbar_label": 9.0,
+          "colorbar_ticks": [
+            8.0
+          ]
+        },
+        "line_widths": {
+          "spine_widths": {
+            "left": 0.8,
+            "right": 0.8,
+            "top": 0.8,
+            "bottom": 0.8
+          },
+          "major_tick_widths": [
+            0.6
+          ],
+          "grid_widths": [
+            0.45
+          ],
+          "expected": {
+            "axis_line_width": 0.8,
+            "major_tick_width": 0.6,
+            "grid_line_width": 0.45
+          }
+        },
+        "colourbar": {
+          "count": 1,
+          "bars": [
+            {
+              "bbox_px": [
+                1086.0551181102362,
+                343.46390660763905,
+                50.7874015748032,
+                733.6531559450768
+              ],
+              "width_cm": 0.43000000000000044,
+              "height_ratio_to_main": 0.78,
+              "right_of_main": true,
+              "overlaps_main": false,
+              "inside_figure": true
+            }
+          ],
+          "expected_width_cm": 0.43,
+          "expected_length_ratio": 0.78
+        },
+        "text": {
+          "count": 20,
+          "outside_count": 0,
+          "outside_sample": [],
+          "min_edge_margin_px": 98.33569750631182,
+          "bbox_overlap_pairs_gt2px": 0
+        },
+        "margins_px": {
+          "left": 255.0,
+          "right": 389.9999999999998,
+          "bottom": 240.0,
+          "top": 150.41903083964507
+        },
+        "sha256": {
+          "png": "379205f87291668e3e670cb89674435a5dbd2315e7eb2d26aa795950ed8ca98c",
+          "pdf": "37864f1a19bf0f7bb9ff5ab0f015d74b73281df3dc436af1b15b612b1e5301b8",
+          "svg": "af5d963fdb74b94eeddf53f4f7a6da40669f21cd3350e5ee5a944249518ddf1f"
+        },
+        "png": {
+          "size_px": [
+            1417,
+            1331
+          ],
+          "dpi": [
+            299.9994,
+            299.9994
+          ],
+          "format": "PNG"
+        },
+        "pdf": {
+          "page_size_pt": [
+            340.08,
+            319.44
+          ],
+          "pages": 1,
+          "fonts": [
+            "DXTNSC+Helvetica                     CID TrueType      Identity-H       yes yes yes     17  0"
+          ],
+          "type3": false,
+          "cid_truetype": true,
+          "text_len": 650,
+          "text_sample": [
+            "value (km/s)",
+            "           40°N",
+            "",
+            "",
+            "                                                              4.7",
+            "",
+            "           38°N",
+            ""
+          ]
+        },
+        "svg": {
+          "width": "340.08pt",
+          "height": "319.44pt",
+          "viewBox": "0 0 340.08 319.44",
+          "text_elements": 20,
+          "image_elements": 2,
+          "has_helvetica_fallback": true,
+          "text_sample": [
+            "108°E",
+            "110°E",
+            "112°E",
+            "114°E",
+            "116°E",
+            "Longitude",
+            "30°N",
+            "32°N"
+          ]
+        },
+        "physical_checks": {
+          "png_width_cm": 11.997266666666668,
+          "png_width_error_cm": -0.0027333333333317,
+          "pdf_width_cm": 11.997266666666665,
+          "svg_width": "340.08pt",
+          "source_png_width_px_equals_metadata": true
+        }
+      },
+      "period-slice": {
+        "width_cm_requested": 12.0,
+        "target": "map",
+        "model_id": "rayleigh",
+        "variable": "phase_velocity",
+        "representation": "relative",
+        "mode": "relative",
+        "level": 40.0,
+        "image": {
+          "width_px": 1417,
+          "height_px": 1294,
+          "dpi": 300,
+          "pixel_origin": "top-left"
+        },
+        "axes_bbox_px": {
+          "left": 255.00000000000017,
+          "top": 150.30315499374933,
+          "right": 1027.0,
+          "bottom": 1054.0
+        },
+        "font": {
+          "requested": "Helvetica",
+          "resolved": "Helvetica",
+          "substituted": false
+        },
+        "visible_xticklabels": [
+          "170.0°E",
+          "172.5°E",
+          "175.0°E",
+          "177.5°E",
+          "180.0°E"
+        ],
+        "visible_yticklabels": [
+          "42.5°S",
+          "40.0°S",
+          "37.5°S",
+          "35.0°S"
+        ],
+        "font_sizes": {
+          "axis_label": 9.0,
+          "y_axis_label": 9.0,
+          "title": 10.0,
+          "tick_labels": [
+            8.0
+          ],
+          "colorbar_label": 9.0,
+          "colorbar_ticks": [
+            8.0
+          ]
+        },
+        "line_widths": {
+          "spine_widths": {
+            "left": 0.8,
+            "right": 0.8,
+            "top": 0.8,
+            "bottom": 0.8
+          },
+          "major_tick_widths": [
+            0.6
+          ],
+          "grid_widths": [
+            0.45
+          ],
+          "expected": {
+            "axis_line_width": 0.8,
+            "major_tick_width": 0.6,
+            "grid_line_width": 0.45
+          }
+        },
+        "colourbar": {
+          "count": 1,
+          "bars": [
+            {
+              "bbox_px": [
+                1086.0551181102362,
+                339.40665295068754,
+                50.7874015748032,
+                704.8835391048755
+              ],
+              "width_cm": 0.43000000000000044,
+              "height_ratio_to_main": 0.7799999999999999,
+              "right_of_main": true,
+              "overlaps_main": false,
+              "inside_figure": true
+            }
+          ],
+          "expected_width_cm": 0.43,
+          "expected_length_ratio": 0.78
+        },
+        "text": {
+          "count": 20,
+          "outside_count": 0,
+          "outside_sample": [],
+          "min_edge_margin_px": 73.66959635416683,
+          "bbox_overlap_pairs_gt2px": 0
+        },
+        "margins_px": {
+          "left": 255.00000000000017,
+          "right": 390.0,
+          "bottom": 240.0,
+          "top": 150.30315499374933
+        },
+        "sha256": {
+          "png": "de143fdb49c3bad34e0f56dafa1539e210dd73ca5765f9641ca26879efcebbd3",
+          "pdf": "015a2a52c992efdacaad25af05336b32c5a65216aabc1495d5cd1f698cb6b990",
+          "svg": "449ce7cd2e7dc734e7a324c46b55e3552cd46c4c37768da0576cd2f878b8e46b"
+        },
+        "png": {
+          "size_px": [
+            1417,
+            1294
+          ],
+          "dpi": [
+            299.9994,
+            299.9994
+          ],
+          "format": "PNG"
+        },
+        "pdf": {
+          "page_size_pt": [
+            340.08,
+            310.56
+          ],
+          "pages": 1,
+          "fonts": [
+            "QXLTZD+Helvetica                     CID TrueType      Identity-H       yes yes yes     18  0"
+          ],
+          "type3": false,
+          "cid_truetype": true,
+          "text_len": 701,
+          "text_sample": [
+            "phase_velocity (%) · period 40 s",
+            "",
+            "",
+            "",
+            "           35.0°S                                                       4",
+            "",
+            "",
+            ""
+          ]
+        },
+        "svg": {
+          "width": "340.08pt",
+          "height": "310.56pt",
+          "viewBox": "0 0 340.08 310.56",
+          "text_elements": 18,
+          "image_elements": 2,
+          "has_helvetica_fallback": true,
+          "text_sample": [
+            "170.0°E",
+            "172.5°E",
+            "175.0°E",
+            "177.5°E",
+            "180.0°E",
+            "Longitude",
+            "42.5°S",
+            "40.0°S"
+          ]
+        },
+        "physical_checks": {
+          "png_width_cm": 11.997266666666668,
+          "png_width_error_cm": -0.0027333333333317,
+          "pdf_width_cm": 11.997266666666665,
+          "svg_width": "340.08pt",
+          "source_png_width_px_equals_metadata": true
+        }
+      },
+      "depth-slice": {
+        "width_cm_requested": 12.0,
+        "target": "map",
+        "model_id": "fft",
+        "variable": "vs",
+        "representation": "relative",
+        "mode": "relative",
+        "level": 300.0,
+        "image": {
+          "width_px": 1417,
+          "height_px": 1331,
+          "dpi": 300,
+          "pixel_origin": "top-left"
+        },
+        "axes_bbox_px": {
+          "left": 255.0,
+          "top": 150.41903083964507,
+          "right": 1027.0000000000002,
+          "bottom": 1091.0
+        },
+        "font": {
+          "requested": "Helvetica",
+          "resolved": "Helvetica",
+          "substituted": false
+        },
+        "visible_xticklabels": [
+          "108°E",
+          "110°E",
+          "112°E",
+          "114°E",
+          "116°E"
+        ],
+        "visible_yticklabels": [
+          "30°N",
+          "32°N",
+          "34°N",
+          "36°N",
+          "38°N",
+          "40°N"
+        ],
+        "font_sizes": {
+          "axis_label": 9.0,
+          "y_axis_label": 9.0,
+          "title": 10.0,
+          "tick_labels": [
+            8.0
+          ],
+          "colorbar_label": 9.0,
+          "colorbar_ticks": [
+            8.0
+          ]
+        },
+        "line_widths": {
+          "spine_widths": {
+            "left": 0.8,
+            "right": 0.8,
+            "top": 0.8,
+            "bottom": 0.8
+          },
+          "major_tick_widths": [
+            0.6
+          ],
+          "grid_widths": [
+            0.45
+          ],
+          "expected": {
+            "axis_line_width": 0.8,
+            "major_tick_width": 0.6,
+            "grid_line_width": 0.45
+          }
+        },
+        "colourbar": {
+          "count": 1,
+          "bars": [
+            {
+              "bbox_px": [
+                1086.0551181102362,
+                343.46390660763905,
+                50.7874015748032,
+                733.6531559450768
+              ],
+              "width_cm": 0.43000000000000044,
+              "height_ratio_to_main": 0.78,
+              "right_of_main": true,
+              "overlaps_main": false,
+              "inside_figure": true
+            }
+          ],
+          "expected_width_cm": 0.43,
+          "expected_length_ratio": 0.78
+        },
+        "text": {
+          "count": 22,
+          "outside_count": 0,
+          "outside_sample": [],
+          "min_edge_margin_px": 98.33569750631182,
+          "bbox_overlap_pairs_gt2px": 0
+        },
+        "margins_px": {
+          "left": 255.0,
+          "right": 389.9999999999998,
+          "bottom": 240.0,
+          "top": 150.41903083964507
+        },
+        "sha256": {
+          "png": "40b2c9516866fbd19069d7f42e46ce8c7514e6cfdae1e4471d4b86fc3ba60725",
+          "pdf": "327377e209fd81f19185a6157491020250984aa2dcd0dbb8e7290bd6fdd5bb03",
+          "svg": "04818d00683aab63b589e05e68424e4441613ed25f5d9dc26088d5fa422c1bf3"
+        },
+        "png": {
+          "size_px": [
+            1417,
+            1331
+          ],
+          "dpi": [
+            299.9994,
+            299.9994
+          ],
+          "format": "PNG"
+        },
+        "pdf": {
+          "page_size_pt": [
+            340.08,
+            319.44
+          ],
+          "pages": 1,
+          "fonts": [
+            "CLQLFA+Helvetica                     CID TrueType      Identity-H       yes yes yes     20  0"
+          ],
+          "type3": false,
+          "cid_truetype": true,
+          "text_len": 619,
+          "text_sample": [
+            "vs (%) · depth 300 km",
+            "           40°N",
+            "",
+            "",
+            "",
+            "",
+            "                                                              4",
+            "           38°N"
+          ]
+        },
+        "svg": {
+          "width": "340.08pt",
+          "height": "319.44pt",
+          "viewBox": "0 0 340.08 319.44",
+          "text_elements": 20,
+          "image_elements": 3,
+          "has_helvetica_fallback": true,
+          "text_sample": [
+            "108°E",
+            "110°E",
+            "112°E",
+            "114°E",
+            "116°E",
+            "Longitude",
+            "30°N",
+            "32°N"
+          ]
+        },
+        "physical_checks": {
+          "png_width_cm": 11.997266666666668,
+          "png_width_error_cm": -0.0027333333333317,
+          "pdf_width_cm": 11.997266666666665,
+          "svg_width": "340.08pt",
+          "source_png_width_px_equals_metadata": true
+        }
+      },
+      "vertical-section": {
+        "width_cm_requested": 12.0,
+        "target": "section",
+        "model_id": "fft",
+        "variable": "vs",
+        "representation": "relative",
+        "mode": "relative",
+        "level": null,
+        "image": {
+          "width_px": 1417,
+          "height_px": 843,
+          "dpi": 300,
+          "pixel_origin": "top-left"
+        },
+        "axes_bbox_px": {
+          "left": 255.0,
+          "top": 164.77235671054905,
+          "right": 1027.0000000000002,
+          "bottom": 603.0
+        },
+        "font": {
+          "requested": "Helvetica",
+          "resolved": "Helvetica",
+          "substituted": false
+        },
+        "visible_xticklabels": [
+          "0",
+          "200",
+          "400",
+          "600"
+        ],
+        "visible_yticklabels": [
+          "100",
+          "200",
+          "300",
+          "400",
+          "500"
+        ],
+        "font_sizes": {
+          "axis_label": 9.0,
+          "y_axis_label": 9.0,
+          "title": 10.0,
+          "tick_labels": [
+            8.0
+          ],
+          "colorbar_label": 9.0,
+          "colorbar_ticks": [
+            8.0
+          ]
+        },
+        "line_widths": {
+          "spine_widths": {
+            "left": 0.8,
+            "right": 0.8,
+            "top": 0.8,
+            "bottom": 0.8
+          },
+          "major_tick_widths": [
+            0.6
+          ],
+          "grid_widths": [
+            0.45
+          ],
+          "expected": {
+            "axis_line_width": 0.8,
+            "major_tick_width": 0.6,
+            "grid_line_width": 0.45
+          }
+        },
+        "colourbar": {
+          "count": 1,
+          "bars": [
+            {
+              "bbox_px": [
+                1086.0551181102362,
+                288.2050407618396,
+                50.7874015748032,
+                341.8175617657717
+              ],
+              "width_cm": 0.43000000000000044,
+              "height_ratio_to_main": 0.7799999999999999,
+              "right_of_main": true,
+              "overlaps_main": false,
+              "inside_figure": true
+            }
+          ],
+          "expected_width_cm": 0.43,
+          "expected_length_ratio": 0.78
+        },
+        "text": {
+          "count": 18,
+          "outside_count": 0,
+          "outside_sample": [],
+          "min_edge_margin_px": 112.68902337721568,
+          "bbox_overlap_pairs_gt2px": 0
+        },
+        "margins_px": {
+          "left": 255.0,
+          "right": 389.9999999999998,
+          "bottom": 240.00000000000003,
+          "top": 164.77235671054905
+        },
+        "sha256": {
+          "png": "83b177be0b2496977f97bb703139d8d631dcecba530410114586ab438b1a3712",
+          "pdf": "d099230d144c3e8a00490cc16621a171cfa371810d16639ba20602260488782b",
+          "svg": "d60dac41fa4d72601adcbd57ef040db0139dc8bb175540ed25859a64f996efa8"
+        },
+        "png": {
+          "size_px": [
+            1417,
+            843
+          ],
+          "dpi": [
+            299.9994,
+            299.9994
+          ],
+          "format": "PNG"
+        },
+        "pdf": {
+          "page_size_pt": [
+            340.08,
+            202.32
+          ],
+          "pages": 1,
+          "fonts": [
+            "FHDOEB+Helvetica                     CID TrueType      Identity-H       yes yes yes     17  0"
+          ],
+          "type3": false,
+          "cid_truetype": true,
+          "text_len": 473,
+          "text_sample": [
+            "vs (%) · A–A′",
+            "             100",
+            "                                                   5.0",
+            "             200",
+            "                                                   2.5",
+            "",
+            "",
+            "Depth (km)"
+          ]
+        },
+        "svg": {
+          "width": "340.08pt",
+          "height": "202.32pt",
+          "viewBox": "0 0 340.08 202.32",
+          "text_elements": 18,
+          "image_elements": 2,
+          "has_helvetica_fallback": true,
+          "text_sample": [
+            "0",
+            "200",
+            "400",
+            "600",
+            "Distance (km)",
+            "100",
+            "200",
+            "300"
+          ]
+        },
+        "physical_checks": {
+          "png_width_cm": 11.997266666666668,
+          "png_width_error_cm": -0.0027333333333317,
+          "pdf_width_cm": 11.997266666666665,
+          "svg_width": "340.08pt",
+          "source_png_width_px_equals_metadata": true
+        }
+      },
+      "split-vertical-section": {
+        "width_cm_requested": 12.0,
+        "target": "section",
+        "model_id": "fft",
+        "variable": "vs",
+        "representation": "relative",
+        "mode": "relative",
+        "level": null,
+        "image": {
+          "width_px": 1417,
+          "height_px": 721,
+          "dpi": 300,
+          "pixel_origin": "top-left"
+        },
+        "axes_bbox_px": {
+          "left": 255.0,
+          "top": 165.3852724495664,
+          "right": 811.0000000000001,
+          "bottom": 481.0
+        },
+        "font": {
+          "requested": "Helvetica",
+          "resolved": "Helvetica",
+          "substituted": false
+        },
+        "visible_xticklabels": [
+          "0",
+          "200",
+          "400",
+          "600"
+        ],
+        "visible_yticklabels": [
+          "100",
+          "200",
+          "300",
+          "400",
+          "500"
+        ],
+        "font_sizes": {
+          "axis_label": 9.0,
+          "y_axis_label": 9.0,
+          "title": 10.0,
+          "tick_labels": [
+            8.0
+          ],
+          "colorbar_label": 9.0,
+          "colorbar_ticks": [
+            8.0
+          ]
+        },
+        "line_widths": {
+          "spine_widths": {
+            "left": 0.8,
+            "right": 0.8,
+            "top": 0.8,
+            "bottom": 0.8
+          },
+          "major_tick_widths": [
+            0.6
+          ],
+          "grid_widths": [
+            0.45
+          ],
+          "expected": {
+            "axis_line_width": 0.8,
+            "major_tick_width": 0.6,
+            "grid_line_width": 0.45
+          }
+        },
+        "colourbar": {
+          "count": 2,
+          "bars": [
+            {
+              "bbox_px": [
+                870.0551181102362,
+                274.71762003054766,
+                50.787401574803084,
+                246.17948748933816
+              ],
+              "width_cm": 0.42999999999999944,
+              "height_ratio_to_main": 0.7799999999999998,
+              "right_of_main": true,
+              "overlaps_main": false,
+              "inside_figure": true
+            },
+            {
+              "bbox_px": [
+                1085.8425196850394,
+                274.71762003054766,
+                50.7874015748032,
+                246.17948748933816
+              ],
+              "width_cm": 0.43000000000000044,
+              "height_ratio_to_main": 0.7799999999999998,
+              "right_of_main": true,
+              "overlaps_main": false,
+              "inside_figure": true
+            }
+          ],
+          "expected_width_cm": 0.43,
+          "expected_length_ratio": 0.78
+        },
+        "text": {
+          "count": 22,
+          "outside_count": 0,
+          "outside_sample": [],
+          "min_edge_margin_px": 89.80173305487483,
+          "bbox_overlap_pairs_gt2px": 0
+        },
+        "margins_px": {
+          "left": 255.0,
+          "right": 605.9999999999999,
+          "bottom": 240.0,
+          "top": 165.3852724495664
+        },
+        "sha256": {
+          "png": "6a300bed55bb06e0fc93371b354835c70c8ef9161a095b0824a24fcc7ec05379",
+          "pdf": "26874a9f64a1fe019e7276101b7620b1f1610e619d4e434cd24463e5ee5707e4",
+          "svg": "f267d0b914a4e084fdd4f351163ef49b7c33ab7fe4ad6bd14b7f4fb5f5e1e55f"
+        },
+        "png": {
+          "size_px": [
+            1417,
+            721
+          ],
+          "dpi": [
+            299.9994,
+            299.9994
+          ],
+          "format": "PNG"
+        },
+        "pdf": {
+          "page_size_pt": [
+            340.08,
+            173.04
+          ],
+          "pages": 1,
+          "fonts": [
+            "DDMJBS+Helvetica                     CID TrueType      Identity-H       yes yes yes     18  0"
+          ],
+          "type3": false,
+          "cid_truetype": true,
+          "text_len": 580,
+          "text_sample": [
+            "Lower (>=300 km) · vs (%)",
+            "                        vs (%) · A–A′",
+            "",
+            "",
+            "",
+            "",
+            "                                                     Upper (<300 km) · vs (%)",
+            "             100"
+          ]
+        },
+        "svg": {
+          "width": "340.08pt",
+          "height": "173.04pt",
+          "viewBox": "0 0 340.08 173.04",
+          "text_elements": 18,
+          "image_elements": 3,
+          "has_helvetica_fallback": true,
+          "text_sample": [
+            "0",
+            "200",
+            "400",
+            "600",
+            "Distance (km)",
+            "100",
+            "200",
+            "300"
+          ]
+        },
+        "physical_checks": {
+          "png_width_cm": 11.997266666666668,
+          "png_width_error_cm": -0.0027333333333317,
+          "pdf_width_cm": 11.997266666666665,
+          "svg_width": "340.08pt",
+          "source_png_width_px_equals_metadata": true
+        }
+      }
+    },
+    "17.5cm": {
+      "two-d-map": {
+        "width_cm_requested": 17.5,
+        "target": "map",
+        "model_id": "hole",
+        "variable": "value",
+        "representation": "absolute",
+        "mode": "absolute",
+        "level": null,
+        "image": {
+          "width_px": 2067,
+          "height_px": 2123,
+          "dpi": 300,
+          "pixel_origin": "top-left"
+        },
+        "axes_bbox_px": {
+          "left": 255.0,
+          "top": 150.47909566577118,
+          "right": 1676.9999999999998,
+          "bottom": 1883.0
+        },
+        "font": {
+          "requested": "Helvetica",
+          "resolved": "Helvetica",
+          "substituted": false
+        },
+        "visible_xticklabels": [
+          "108°E",
+          "110°E",
+          "112°E",
+          "114°E",
+          "116°E"
+        ],
+        "visible_yticklabels": [
+          "30°N",
+          "32°N",
+          "34°N",
+          "36°N",
+          "38°N",
+          "40°N"
+        ],
+        "font_sizes": {
+          "axis_label": 9.0,
+          "y_axis_label": 9.0,
+          "title": 10.0,
+          "tick_labels": [
+            8.0
+          ],
+          "colorbar_label": 9.0,
+          "colorbar_ticks": [
+            8.0
+          ]
+        },
+        "line_widths": {
+          "spine_widths": {
+            "left": 0.8,
+            "right": 0.8,
+            "top": 0.8,
+            "bottom": 0.8
+          },
+          "major_tick_widths": [
+            0.6
+          ],
+          "grid_widths": [
+            0.45
+          ],
+          "expected": {
+            "axis_line_width": 0.8,
+            "major_tick_width": 0.6,
+            "grid_line_width": 0.45
+          }
+        },
+        "colourbar": {
+          "count": 1,
+          "bars": [
+            {
+              "bbox_px": [
+                1736.0551181102362,
+                430.5772994767651,
+                50.78740157480297,
+                1351.3663053806988
+              ],
+              "width_cm": 0.42999999999999844,
+              "height_ratio_to_main": 0.7800000000000001,
+              "right_of_main": true,
+              "overlaps_main": false,
+              "inside_figure": true
+            }
+          ],
+          "expected_width_cm": 0.43,
+          "expected_length_ratio": 0.78
+        },
+        "text": {
+          "count": 24,
+          "outside_count": 0,
+          "outside_sample": [],
+          "min_edge_margin_px": 98.3957623324377,
+          "bbox_overlap_pairs_gt2px": 0
+        },
+        "margins_px": {
+          "left": 255.0,
+          "right": 390.0000000000002,
+          "bottom": 240.0000000000001,
+          "top": 150.47909566577118
+        },
+        "sha256": {
+          "png": "fa3bd9b5ce23f92fa5e83828c84bc6b2f0145266d94f7015a4d00f400d7d2ec2",
+          "pdf": "03ebff21a17bad22b8b2db70e1ef4e88b8c0885e0715331d547233f67d84c5fc",
+          "svg": "1dbeb635de2145dc324072ad4cbe57893e1fd8ce57ecc42b72d11898757f1d96"
+        },
+        "png": {
+          "size_px": [
+            2067,
+            2123
+          ],
+          "dpi": [
+            299.9994,
+            299.9994
+          ],
+          "format": "PNG"
+        },
+        "pdf": {
+          "page_size_pt": [
+            496.08,
+            509.52
+          ],
+          "pages": 1,
+          "fonts": [
+            "DXTNSC+Helvetica                     CID TrueType      Identity-H       yes yes yes     17  0"
+          ],
+          "type3": false,
+          "cid_truetype": true,
+          "text_len": 962,
+          "text_sample": [
+            "value (km/s)",
+            "           40°N",
+            "",
+            "",
+            "",
+            "",
+            "                                                                 4.70",
+            ""
+          ]
+        },
+        "svg": {
+          "width": "496.08pt",
+          "height": "509.52pt",
+          "viewBox": "0 0 496.08 509.52",
+          "text_elements": 24,
+          "image_elements": 2,
+          "has_helvetica_fallback": true,
+          "text_sample": [
+            "108°E",
+            "110°E",
+            "112°E",
+            "114°E",
+            "116°E",
+            "Longitude",
+            "30°N",
+            "32°N"
+          ]
+        },
+        "physical_checks": {
+          "png_width_cm": 17.5006,
+          "png_width_error_cm": 0.0005999999999986017,
+          "pdf_width_cm": 17.5006,
+          "svg_width": "496.08pt",
+          "source_png_width_px_equals_metadata": true
+        }
+      },
+      "period-slice": {
+        "width_cm_requested": 17.5,
+        "target": "map",
+        "model_id": "rayleigh",
+        "variable": "phase_velocity",
+        "representation": "relative",
+        "mode": "relative",
+        "level": 40.0,
+        "image": {
+          "width_px": 2067,
+          "height_px": 2055,
+          "dpi": 300,
+          "pixel_origin": "top-left"
+        },
+        "axes_bbox_px": {
+          "left": 255.0,
+          "top": 150.41850570092197,
+          "right": 1676.9999999999998,
+          "bottom": 1815.0
+        },
+        "font": {
+          "requested": "Helvetica",
+          "resolved": "Helvetica",
+          "substituted": false
+        },
+        "visible_xticklabels": [
+          "170.0°E",
+          "172.5°E",
+          "175.0°E",
+          "177.5°E",
+          "180.0°E"
+        ],
+        "visible_yticklabels": [
+          "42.5°S",
+          "40.0°S",
+          "37.5°S",
+          "35.0°S"
+        ],
+        "font_sizes": {
+          "axis_label": 9.0,
+          "y_axis_label": 9.0,
+          "title": 10.0,
+          "tick_labels": [
+            8.0
+          ],
+          "colorbar_label": 9.0,
+          "colorbar_ticks": [
+            8.0
+          ]
+        },
+        "line_widths": {
+          "spine_widths": {
+            "left": 0.8,
+            "right": 0.8,
+            "top": 0.8,
+            "bottom": 0.8
+          },
+          "major_tick_widths": [
+            0.6
+          ],
+          "grid_widths": [
+            0.45
+          ],
+          "expected": {
+            "axis_line_width": 0.8,
+            "major_tick_width": 0.6,
+            "grid_line_width": 0.45
+          }
+        },
+        "colourbar": {
+          "count": 1,
+          "bars": [
+            {
+              "bbox_px": [
+                1736.0551181102362,
+                423.10396437289853,
+                50.78740157480297,
+                1298.3735655532814
+              ],
+              "width_cm": 0.42999999999999844,
+              "height_ratio_to_main": 0.7800000000000004,
+              "right_of_main": true,
+              "overlaps_main": false,
+              "inside_figure": true
+            }
+          ],
+          "expected_width_cm": 0.43,
+          "expected_length_ratio": 0.78
+        },
+        "text": {
+          "count": 20,
+          "outside_count": 0,
+          "outside_sample": [],
+          "min_edge_margin_px": 73.66959635416666,
+          "bbox_overlap_pairs_gt2px": 0
+        },
+        "margins_px": {
+          "left": 255.0,
+          "right": 390.0000000000002,
+          "bottom": 240.0,
+          "top": 150.41850570092197
+        },
+        "sha256": {
+          "png": "bdd82252c7ca5401d7b3352306f403e6683a70e7eb0b54e2429b7928605835fb",
+          "pdf": "582f961996f8433a010a14ef597506d2947904a34d94ff85de3d22a438264054",
+          "svg": "a96e3b9b6347d3668c098e4ae9e85ad8bf1dba516e45e4e4d3239a6ec345b731"
+        },
+        "png": {
+          "size_px": [
+            2067,
+            2055
+          ],
+          "dpi": [
+            299.9994,
+            299.9994
+          ],
+          "format": "PNG"
+        },
+        "pdf": {
+          "page_size_pt": [
+            496.08,
+            493.2
+          ],
+          "pages": 1,
+          "fonts": [
+            "QXLTZD+Helvetica                     CID TrueType      Identity-H       yes yes yes     18  0"
+          ],
+          "type3": false,
+          "cid_truetype": true,
+          "text_len": 794,
+          "text_sample": [
+            "phase_velocity (%) · period 40 s",
+            "",
+            "",
+            "",
+            "",
+            "           35.0°S",
+            "                                                                                 4",
+            ""
+          ]
+        },
+        "svg": {
+          "width": "496.08pt",
+          "height": "493.2pt",
+          "viewBox": "0 0 496.08 493.2",
+          "text_elements": 18,
+          "image_elements": 2,
+          "has_helvetica_fallback": true,
+          "text_sample": [
+            "170.0°E",
+            "172.5°E",
+            "175.0°E",
+            "177.5°E",
+            "180.0°E",
+            "Longitude",
+            "42.5°S",
+            "40.0°S"
+          ]
+        },
+        "physical_checks": {
+          "png_width_cm": 17.5006,
+          "png_width_error_cm": 0.0005999999999986017,
+          "pdf_width_cm": 17.5006,
+          "svg_width": "496.08pt",
+          "source_png_width_px_equals_metadata": true
+        }
+      },
+      "depth-slice": {
+        "width_cm_requested": 17.5,
+        "target": "map",
+        "model_id": "fft",
+        "variable": "vs",
+        "representation": "relative",
+        "mode": "relative",
+        "level": 300.0,
+        "image": {
+          "width_px": 2067,
+          "height_px": 2123,
+          "dpi": 300,
+          "pixel_origin": "top-left"
+        },
+        "axes_bbox_px": {
+          "left": 255.0,
+          "top": 150.47909566577118,
+          "right": 1676.9999999999998,
+          "bottom": 1883.0
+        },
+        "font": {
+          "requested": "Helvetica",
+          "resolved": "Helvetica",
+          "substituted": false
+        },
+        "visible_xticklabels": [
+          "108°E",
+          "110°E",
+          "112°E",
+          "114°E",
+          "116°E"
+        ],
+        "visible_yticklabels": [
+          "30°N",
+          "32°N",
+          "34°N",
+          "36°N",
+          "38°N",
+          "40°N"
+        ],
+        "font_sizes": {
+          "axis_label": 9.0,
+          "y_axis_label": 9.0,
+          "title": 10.0,
+          "tick_labels": [
+            8.0
+          ],
+          "colorbar_label": 9.0,
+          "colorbar_ticks": [
+            8.0
+          ]
+        },
+        "line_widths": {
+          "spine_widths": {
+            "left": 0.8,
+            "right": 0.8,
+            "top": 0.8,
+            "bottom": 0.8
+          },
+          "major_tick_widths": [
+            0.6
+          ],
+          "grid_widths": [
+            0.45
+          ],
+          "expected": {
+            "axis_line_width": 0.8,
+            "major_tick_width": 0.6,
+            "grid_line_width": 0.45
+          }
+        },
+        "colourbar": {
+          "count": 1,
+          "bars": [
+            {
+              "bbox_px": [
+                1736.0551181102362,
+                430.5772994767651,
+                50.78740157480297,
+                1351.3663053806988
+              ],
+              "width_cm": 0.42999999999999844,
+              "height_ratio_to_main": 0.7800000000000001,
+              "right_of_main": true,
+              "overlaps_main": false,
+              "inside_figure": true
+            }
+          ],
+          "expected_width_cm": 0.43,
+          "expected_length_ratio": 0.78
+        },
+        "text": {
+          "count": 22,
+          "outside_count": 0,
+          "outside_sample": [],
+          "min_edge_margin_px": 98.3957623324377,
+          "bbox_overlap_pairs_gt2px": 0
+        },
+        "margins_px": {
+          "left": 255.0,
+          "right": 390.0000000000002,
+          "bottom": 240.0000000000001,
+          "top": 150.47909566577118
+        },
+        "sha256": {
+          "png": "507af35655abd7c92e0c1e7752f8ba36402ebae1dce3cb7335b5394b252a9f2a",
+          "pdf": "11e4b01640384e1c72b62d1de8cd690497c79fb6ff26a2f545617560097fd9aa",
+          "svg": "858b1dd9c4e7edc247a090afcc36656349af3946caa96f258bf85078e313a0e1"
+        },
+        "png": {
+          "size_px": [
+            2067,
+            2123
+          ],
+          "dpi": [
+            299.9994,
+            299.9994
+          ],
+          "format": "PNG"
+        },
+        "pdf": {
+          "page_size_pt": [
+            496.08,
+            509.52
+          ],
+          "pages": 1,
+          "fonts": [
+            "CLQLFA+Helvetica                     CID TrueType      Identity-H       yes yes yes     20  0"
+          ],
+          "type3": false,
+          "cid_truetype": true,
+          "text_len": 718,
+          "text_sample": [
+            "vs (%) · depth 300 km",
+            "           40°N",
+            "",
+            "",
+            "",
+            "",
+            "                                                                          4",
+            "           38°N"
+          ]
+        },
+        "svg": {
+          "width": "496.08pt",
+          "height": "509.52pt",
+          "viewBox": "0 0 496.08 509.52",
+          "text_elements": 20,
+          "image_elements": 3,
+          "has_helvetica_fallback": true,
+          "text_sample": [
+            "108°E",
+            "110°E",
+            "112°E",
+            "114°E",
+            "116°E",
+            "Longitude",
+            "30°N",
+            "32°N"
+          ]
+        },
+        "physical_checks": {
+          "png_width_cm": 17.5006,
+          "png_width_error_cm": 0.0005999999999986017,
+          "pdf_width_cm": 17.5006,
+          "svg_width": "496.08pt",
+          "source_png_width_px_equals_metadata": true
+        }
+      },
+      "vertical-section": {
+        "width_cm_requested": 17.5,
+        "target": "section",
+        "model_id": "fft",
+        "variable": "vs",
+        "representation": "relative",
+        "mode": "relative",
+        "level": null,
+        "image": {
+          "width_px": 2067,
+          "height_px": 1212,
+          "dpi": 300,
+          "pixel_origin": "top-left"
+        },
+        "axes_bbox_px": {
+          "left": 255.0,
+          "top": 164.7983047181358,
+          "right": 1676.9999999999998,
+          "bottom": 972.0
+        },
+        "font": {
+          "requested": "Helvetica",
+          "resolved": "Helvetica",
+          "substituted": false
+        },
+        "visible_xticklabels": [
+          "0",
+          "200",
+          "400",
+          "600"
+        ],
+        "visible_yticklabels": [
+          "100",
+          "200",
+          "300",
+          "400",
+          "500"
+        ],
+        "font_sizes": {
+          "axis_label": 9.0,
+          "y_axis_label": 9.0,
+          "title": 10.0,
+          "tick_labels": [
+            8.0
+          ],
+          "colorbar_label": 9.0,
+          "colorbar_ticks": [
+            8.0
+          ]
+        },
+        "line_widths": {
+          "spine_widths": {
+            "left": 0.8,
+            "right": 0.8,
+            "top": 0.8,
+            "bottom": 0.8
+          },
+          "major_tick_widths": [
+            0.6
+          ],
+          "grid_widths": [
+            0.45
+          ],
+          "expected": {
+            "axis_line_width": 0.8,
+            "major_tick_width": 0.6,
+            "grid_line_width": 0.45
+          }
+        },
+        "colourbar": {
+          "count": 1,
+          "bars": [
+            {
+              "bbox_px": [
+                1736.0551181102362,
+                328.792186481005,
+                50.78740157480297,
+                629.6173223198541
+              ],
+              "width_cm": 0.42999999999999844,
+              "height_ratio_to_main": 0.78,
+              "right_of_main": true,
+              "overlaps_main": false,
+              "inside_figure": true
+            }
+          ],
+          "expected_width_cm": 0.43,
+          "expected_length_ratio": 0.78
+        },
+        "text": {
+          "count": 20,
+          "outside_count": 0,
+          "outside_sample": [],
+          "min_edge_margin_px": 112.71497138480254,
+          "bbox_overlap_pairs_gt2px": 0
+        },
+        "margins_px": {
+          "left": 255.0,
+          "right": 390.0000000000002,
+          "bottom": 240.0,
+          "top": 164.7983047181358
+        },
+        "sha256": {
+          "png": "30b53ad79fe51277c75a485bd74b912b49783b76afcf3a4d859240d3f9590568",
+          "pdf": "efd09389dfbdb96ab0fcc84fa0516d782fb7b10a5161fbb289644159423c8b00",
+          "svg": "e826a6cc61be8112e8e9db0a4d30c46210e163c40089db64ea88c8c25f1d2eca"
+        },
+        "png": {
+          "size_px": [
+            2067,
+            1212
+          ],
+          "dpi": [
+            299.9994,
+            299.9994
+          ],
+          "format": "PNG"
+        },
+        "pdf": {
+          "page_size_pt": [
+            496.08,
+            290.88
+          ],
+          "pages": 1,
+          "fonts": [
+            "HLBOXY+Helvetica                     CID TrueType      Identity-H       yes yes yes     17  0"
+          ],
+          "type3": false,
+          "cid_truetype": true,
+          "text_len": 473,
+          "text_sample": [
+            "vs (%) · A–A′",
+            "             100",
+            "",
+            "",
+            "",
+            "                                                   4",
+            "             200",
+            ""
+          ]
+        },
+        "svg": {
+          "width": "496.08pt",
+          "height": "290.88pt",
+          "viewBox": "0 0 496.08 290.88",
+          "text_elements": 18,
+          "image_elements": 2,
+          "has_helvetica_fallback": true,
+          "text_sample": [
+            "0",
+            "200",
+            "400",
+            "600",
+            "Distance (km)",
+            "100",
+            "200",
+            "300"
+          ]
+        },
+        "physical_checks": {
+          "png_width_cm": 17.5006,
+          "png_width_error_cm": 0.0005999999999986017,
+          "pdf_width_cm": 17.5006,
+          "svg_width": "496.08pt",
+          "source_png_width_px_equals_metadata": true
+        }
+      },
+      "split-vertical-section": {
+        "width_cm_requested": 17.5,
+        "target": "section",
+        "model_id": "fft",
+        "variable": "vs",
+        "representation": "relative",
+        "mode": "relative",
+        "level": null,
+        "image": {
+          "width_px": 2067,
+          "height_px": 1090,
+          "dpi": 300,
+          "pixel_origin": "top-left"
+        },
+        "axes_bbox_px": {
+          "left": 255.0,
+          "top": 165.41122045715315,
+          "right": 1461.0,
+          "bottom": 850.0
+        },
+        "font": {
+          "requested": "Helvetica",
+          "resolved": "Helvetica",
+          "substituted": false
+        },
+        "visible_xticklabels": [
+          "0",
+          "200",
+          "400",
+          "600"
+        ],
+        "visible_yticklabels": [
+          "100",
+          "200",
+          "300",
+          "400",
+          "500"
+        ],
+        "font_sizes": {
+          "axis_label": 9.0,
+          "y_axis_label": 9.0,
+          "title": 10.0,
+          "tick_labels": [
+            8.0
+          ],
+          "colorbar_label": 9.0,
+          "colorbar_ticks": [
+            8.0
+          ]
+        },
+        "line_widths": {
+          "spine_widths": {
+            "left": 0.8,
+            "right": 0.8,
+            "top": 0.8,
+            "bottom": 0.8
+          },
+          "major_tick_widths": [
+            0.6
+          ],
+          "grid_widths": [
+            0.45
+          ],
+          "expected": {
+            "axis_line_width": 0.8,
+            "major_tick_width": 0.6,
+            "grid_line_width": 0.45
+          }
+        },
+        "colourbar": {
+          "count": 2,
+          "bars": [
+            {
+              "bbox_px": [
+                1520.0551181102362,
+                315.30476574971317,
+                50.78740157480297,
+                533.9792480434205
+              ],
+              "width_cm": 0.42999999999999844,
+              "height_ratio_to_main": 0.7799999999999999,
+              "right_of_main": true,
+              "overlaps_main": false,
+              "inside_figure": true
+            },
+            {
+              "bbox_px": [
+                1735.8425196850394,
+                315.30476574971317,
+                50.7874015748032,
+                533.9792480434205
+              ],
+              "width_cm": 0.43000000000000044,
+              "height_ratio_to_main": 0.7799999999999999,
+              "right_of_main": true,
+              "overlaps_main": false,
+              "inside_figure": true
+            }
+          ],
+          "expected_width_cm": 0.43,
+          "expected_length_ratio": 0.78
+        },
+        "text": {
+          "count": 28,
+          "outside_count": 0,
+          "outside_sample": [],
+          "min_edge_margin_px": 113.32788712381989,
+          "bbox_overlap_pairs_gt2px": 0
+        },
+        "margins_px": {
+          "left": 255.0,
+          "right": 606.0,
+          "bottom": 240.0,
+          "top": 165.41122045715315
+        },
+        "sha256": {
+          "png": "f9ed2bd522c7386fe374f54ae060a19157c6711408018459dd5443df8559fb91",
+          "pdf": "87375528443c2d9be8bea6630df045ec7e09c0eda3c12333ad576deb1f199f95",
+          "svg": "a43ffbb4a04bcb69b2d5db2975b2cf72f72ba75dd2f73ec5c35e934110099f38"
+        },
+        "png": {
+          "size_px": [
+            2067,
+            1090
+          ],
+          "dpi": [
+            299.9994,
+            299.9994
+          ],
+          "format": "PNG"
+        },
+        "pdf": {
+          "page_size_pt": [
+            496.08,
+            261.6
+          ],
+          "pages": 1,
+          "fonts": [
+            "ECPFAR+Helvetica                     CID TrueType      Identity-H       yes yes yes     18  0"
+          ],
+          "type3": false,
+          "cid_truetype": true,
+          "text_len": 932,
+          "text_sample": [
+            "vs (%) · A–A′",
+            "             100",
+            "",
+            "                                                   2                               3",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "svg": {
+          "width": "496.08pt",
+          "height": "261.6pt",
+          "viewBox": "0 0 496.08 261.6",
+          "text_elements": 24,
+          "image_elements": 3,
+          "has_helvetica_fallback": true,
+          "text_sample": [
+            "0",
+            "200",
+            "400",
+            "600",
+            "Distance (km)",
+            "100",
+            "200",
+            "300"
+          ]
+        },
+        "physical_checks": {
+          "png_width_cm": 17.5006,
+          "png_width_error_cm": 0.0005999999999986017,
+          "pdf_width_cm": 17.5006,
+          "svg_width": "496.08pt",
+          "source_png_width_px_equals_metadata": true
+        }
+      }
+    }
+  },
+  "checks": {
+    "all_15_cases_exported": true,
+    "text_outside_count": 0,
+    "text_overlap_pairs_gt2px": 0,
+    "minimum_text_edge_margin_px": 14.710474186669103,
+    "max_absolute_png_width_error_cm": 0.0027333333333317,
+    "png_300dpi": true,
+    "pdf_cid_truetype_all": true,
+    "svg_editable_text_all": true,
+    "font_resolved": "Helvetica",
+    "no_unintended_text_clipping": true,
+    "split_section_note": "split-vertical-section is an additional DS feature check; the four core Publication Style types are two-d-map, period-slice, depth-slice and vertical-section",
+    "not_checked": [
+      "journal-specific typography rules",
+      "real TPWT/FFT/MCMC data",
+      "Windows/Linux font rasterisation (see FV-4)"
+    ]
+  }
+}

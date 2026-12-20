@@ -1,0 +1,112 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "seiscanvas"
+version = "0.1.0"
+description = "Local interactive scientific plotting workbench for seismological models"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+authors = [{ name = "Sonder M. W." }]
+keywords = ["seismology", "visualization", "geoscience", "matplotlib"]
+classifiers = [
+  "Development Status :: 2 - Pre-Alpha",
+  "Environment :: Console",
+  "Framework :: FastAPI",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering",
+]
+dependencies = [
+  "fastapi>=0.115",
+  "matplotlib>=3.9",
+  "numpy>=2.0",
+  "pyproj>=3.7",
+  "pydantic>=2.10",
+  "typer>=0.15",
+  "uvicorn>=0.34",
+  "xarray>=2025.1",
+  "scipy>=1.14",
+  "shapely>=2.0",
+  "netcdf4>=1.7",
+  "cartopy>=0.26.0",
+  "platformdirs>=4.15.1",
+  "pyshp>=3.2.0",
+  "tomli-w>=1.2.0",
+  "cmap>=0.8.0",
+  "cmcrameri>=2.0.2",
+  "cmasher>=1.9.4",
+  "rasterio>=1.5.2",
+  "python-multipart>=0.0.36",
+  "rich>=14.0",
+]
+
+[project.scripts]
+seiscanvas = "seiscanvas.cli:main"
+
+[dependency-groups]
+dev = [
+  "httpx2>=2.18",
+  "pillow>=11",
+  "pytest>=8.3",
+  "ruff>=0.9",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/seiscanvas"]
+
+[tool.hatch.build.targets.sdist]
+# The sdist carries build/test reproduction sources, docs text, scripts, the
+# curated examples and the small committed synthetic fixtures. Large
+# deterministic fixtures are regenerated from scripts/generate_synthetic_fixtures.py
+# on demand; historical validation images and private trial data never ship.
+exclude = [
+  "/docs/validation/v0.1.0/assets",
+  "/docs/validation/v0.1.0/assets/**",
+  "/private*",
+  "/private*/**",
+  "/research*",
+  "/research*/**",
+  "/*SeisCanvas*",
+  "/*SeisCanvas*/**",
+  "/*.zip",
+  "/*.zip.*",
+  "/*.7z",
+  "/*.rar",
+  "/*.tar",
+  "/*.tar.*",
+  "/*.bak",
+  "/tests/fixtures/synthetic/data/fft.csv",
+  "/tests/fixtures/synthetic/data/fft.nc",
+  "/tests/fixtures/synthetic/data/mcmc.csv",
+  "/tests/fixtures/synthetic/data/synthetic_terrain.nc",
+  "/tests/fixtures/synthetic/data/tpwt/combined.csv",
+  "/tests/fixtures/synthetic/data/tpwt/wrapped.csv",
+  "/tests/fixtures/synthetic/data/tpwt/f*.dat",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = [
+  "packaging: build/install/launch checks of the built wheel (opt in with SEISCANVAS_RUN_PACKAGING=1)",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["seiscanvas"]

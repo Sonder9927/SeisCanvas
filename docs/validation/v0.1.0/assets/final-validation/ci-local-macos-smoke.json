@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "app_version": "0.1.0",
+  "python": "3.12.11",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "system": "Darwin",
+  "machine": "arm64",
+  "font_requested": "Helvetica",
+  "font_resolved": "Helvetica",
+  "font_substituted": false,
+  "fallback_requested": "SeisCanvas FV4 Missing Font 42",
+  "fallback_resolved": "Helvetica",
+  "fallback_substituted": true,
+  "checks": {
+    "health_ok": true,
+    "project_api": true,
+    "preview_api": true,
+    "map_render": true,
+    "section_render": true,
+    "missing_font_fallback": true,
+    "exports": {
+      "png": {
+        "bytes": 176361,
+        "dpi": 300,
+        "width_px": 1417
+      },
+      "pdf": {
+        "bytes": 113995,
+        "dpi": 300,
+        "width_px": 1417
+      },
+      "svg": {
+        "bytes": 159908,
+        "dpi": 300,
+        "width_px": 1417
+      }
+    }
+  },
+  "environment": {
+    "cwd": "<redacted-repo-root>",
+    "mplconfigdir": "<redacted-repo-root>/.cache/mpl"
+  }
+}

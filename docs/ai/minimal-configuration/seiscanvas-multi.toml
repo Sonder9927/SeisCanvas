@@ -1,0 +1,12 @@
+# Multiple models and a station layer: IDs/names and defaults are resolved
+# deterministically from file order/path; no scientific field is inferred from
+# method names or filenames.
+[[models]]
+path = "data/self-described-vs.nc"
+
+[[models]]
+path = "data/phase-period.nc"
+
+[[layers]]
+type = "station"
+path = "data/stations.csv"

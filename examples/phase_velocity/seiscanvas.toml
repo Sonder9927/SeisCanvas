@@ -1,0 +1,4 @@
+# SYNTHETIC phase-velocity example (not observations).
+# Units, CRS, period axis and absolute representation are embedded in the NetCDF.
+[[models]]
+path = "data/phase_velocity.nc"

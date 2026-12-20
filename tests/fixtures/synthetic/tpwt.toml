@@ -1,0 +1,114 @@
+# Synthetic validation of mixed grid and dateline.
+version = 1
+[project]
+name = "SYNTHETIC TPWT — dateline"
+[map]
+region = [169, 181, -44, -33]
+projection = "mercator"
+[view]
+type = "map"
+model = "rayleigh"
+parameter = "phase_velocity"
+period = 40
+mode = "relative"
+[colormap]
+name = "RdBu"
+reverse = false
+range_mode = "fixed"
+range = [-5.0, 5.0]
+center = 0.0
+symmetric = true
+scope = "current_slice"
+[interpolation]
+method = "linear"
+spacing = "auto"
+extrapolate = false
+[smoothing]
+enabled = false
+[mask]
+method = "station_hull"
+stations = "stations"
+[export]
+directory = "figures"
+format = "pdf"
+dpi = 300
+[[models]]
+id = "rayleigh"
+name = "SYNTHETIC Rayleigh phase velocity"
+format = "table"
+header = false
+columns = ["longitude", "latitude", "phase_velocity"]
+units = { period = "s", phase_velocity = "km/s" }
+representation = "absolute"
+crs = "EPSG:4326"
+[models.reference]
+method = "horizontal_mean"
+region = "station_hull"
+weighting = "area_weighted"
+stations = "stations"
+
+[[models.files]]
+path = "data/tpwt/f010.dat"
+period = 10
+
+[[models.files]]
+path = "data/tpwt/f020.dat"
+period = 20
+
+[[models.files]]
+path = "data/tpwt/f030.dat"
+period = 30
+
+[[models.files]]
+path = "data/tpwt/f040.dat"
+period = 40
+
+[[models.files]]
+path = "data/tpwt/f050.dat"
+period = 50
+
+[[models.files]]
+path = "data/tpwt/f060.dat"
+period = 60
+
+[[models.files]]
+path = "data/tpwt/f070.dat"
+period = 70
+
+[[models.files]]
+path = "data/tpwt/f080.dat"
+period = 80
+
+[[models.files]]
+path = "data/tpwt/f090.dat"
+period = 90
+
+[[models.files]]
+path = "data/tpwt/f100.dat"
+period = 100
+
+[[models.files]]
+path = "data/tpwt/f110.dat"
+period = 110
+
+[[models.files]]
+path = "data/tpwt/f120.dat"
+period = 120
+
+[[layers]]
+id = "topography"
+type = "topography"
+source = "auto"
+visible = false
+
+[[layers]]
+id = "coastline"
+type = "coastline"
+source = "auto"
+visible = false
+
+[[layers]]
+id = "stations"
+type = "station"
+path = "data/tpwt/stations.csv"
+visible = true

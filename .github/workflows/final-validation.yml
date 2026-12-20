@@ -1,0 +1,89 @@
+name: Final Validation matrix
+
+"on":
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  platform-smoke:
+    name: ${{ matrix.os }} · Python 3.12
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, windows-latest, ubuntu-latest]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install locked Python environment
+        run: uv sync --locked
+
+      - name: Generate deterministic large synthetic fixtures
+        run: uv run python scripts/generate_synthetic_fixtures.py
+
+      - name: CLI version and validate
+        run: |
+          uv run seiscanvas --version
+          uv run seiscanvas validate tests/fixtures/synthetic/seiscanvas.toml
+
+      - name: Run cross-platform startup / draw / font-fallback / export smoke
+        env:
+          MPLCONFIGDIR: ${{ runner.temp }}/seiscanvas-mpl
+        run: >-
+          uv run python scripts/final_validation_platform_smoke.py
+          --output "${{ runner.temp }}/seiscanvas-${{ matrix.os }}-smoke.json"
+
+      - name: Cross-platform unit and API regression
+        shell: bash
+        run: |
+          set +e
+          uv run pytest -q --tb=short tests/unit tests/integration/test_api.py \
+            tests/integration/test_final_validation_science_cache.py 2>&1 | tee pytest-regression.txt
+          status=${PIPESTATUS[0]}
+          if [ "$status" -ne 0 ]; then
+            {
+              echo '### Pytest failure summary'
+              echo '```text'
+              tail -n 160 pytest-regression.txt
+              echo '```'
+            } >> "$GITHUB_STEP_SUMMARY"
+            python - <<'PY'
+          from pathlib import Path
+          text = Path("pytest-regression.txt").read_text(encoding="utf-8", errors="replace")
+          detail = "\n".join(text.splitlines()[-140:])
+          escaped = detail.replace("%", "%25").replace("\r", "").replace("\n", "%0A")
+          print("::error title=Pytest failure details::" + escaped)
+          PY
+            exit "$status"
+          fi
+
+      - name: Frontend install, typecheck, unit tests and bundle
+        working-directory: frontend
+        run: |
+          npm ci
+          npm run typecheck
+          npm test
+          npm run build
+
+      - name: Upload smoke result
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: seiscanvas-smoke-${{ matrix.os }}
+          path: ${{ runner.temp }}/seiscanvas-${{ matrix.os }}-smoke.json
+          if-no-files-found: error
+          retention-days: 14

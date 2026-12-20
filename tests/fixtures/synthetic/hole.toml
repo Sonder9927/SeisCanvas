@@ -1,0 +1,40 @@
+version = 1
+[project]
+name = "SYNTHETIC 2D missing-cell test"
+[map]
+region = [107,117,30,40]
+projection = "mercator"
+[view]
+type = "map"
+model = "hole"
+parameter = "value"
+mode = "absolute"
+[colormap]
+name = "RdBu"
+range_mode = "fixed"
+range = [4.3,4.7]
+[interpolation]
+method = "linear"
+extrapolate = false
+[mask]
+method = "full"
+[[models]]
+id = "hole"
+name = "SYNTHETIC hole"
+path = "data/controls/hole.csv"
+format = "table"
+header = true
+delimiter = "comma"
+topology = "grid"
+units = { value = "km/s" }
+representation = "absolute"
+[[layers]]
+id = "topography"
+type = "topography"
+source = "auto"
+visible = false
+[[layers]]
+id = "coastline"
+type = "coastline"
+source = "auto"
+visible = false

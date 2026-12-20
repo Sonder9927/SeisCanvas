@@ -1,0 +1,205 @@
+{
+  "timestamp_utc": "2026-12-18T08:41:58Z",
+  "environment": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "python": "3.12.11",
+    "processor": "arm",
+    "cpu_count": 10
+  },
+  "workloads": {
+    "large-2d": {
+      "source": "large-2d.nc",
+      "shape_lat_lon": [
+        901,
+        1201
+      ],
+      "variables": [
+        "value"
+      ]
+    },
+    "large-3d": {
+      "source": "large-3d.nc",
+      "shape_depth_lat_lon": [
+        61,
+        181,
+        241
+      ],
+      "variables": [
+        "vs"
+      ]
+    },
+    "large-period": {
+      "source": "large-period.nc",
+      "shape_period_lat_lon": [
+        12,
+        181,
+        241
+      ],
+      "variables": [
+        "phase_velocity"
+      ]
+    },
+    "terrain_shape": [
+      201,
+      201
+    ]
+  },
+  "warmup": 2,
+  "samples_per_metric": 20,
+  "cold": {
+    "large-2d": {
+      "load_config_s": 0.0008752079447731376,
+      "load_data_and_state_s": 0.20420462498441339,
+      "first_preview_s": 0.33382583304774016,
+      "first_image_px": [
+        1063,
+        1097
+      ],
+      "first_font": "Helvetica",
+      "first_basemap": "terrain"
+    },
+    "large-3d": {
+      "load_config_s": 0.000724624958820641,
+      "load_data_and_state_s": 0.033867749967612326,
+      "first_preview_s": 0.2994254590012133,
+      "first_image_px": [
+        1063,
+        1097
+      ],
+      "first_font": "Helvetica",
+      "first_basemap": "terrain"
+    },
+    "large-period": {
+      "load_config_s": 0.0006723339902237058,
+      "load_data_and_state_s": 0.009709583013318479,
+      "first_preview_s": 0.29849691700655967,
+      "first_image_px": [
+        1063,
+        1097
+      ],
+      "first_font": "Helvetica",
+      "first_basemap": "terrain"
+    }
+  },
+  "metrics": {
+    "warm_map_large-2d": {
+      "n": 20,
+      "min_s": 0.2807899999897927,
+      "median_s": 0.28872202103957534,
+      "p95_s": 0.3512869579717517,
+      "max_s": 0.3540153750218451
+    },
+    "warm_map_large-3d": {
+      "n": 20,
+      "min_s": 0.293400541995652,
+      "median_s": 0.30100052093621343,
+      "p95_s": 0.36283079197164625,
+      "max_s": 0.36980825010687113
+    },
+    "warm_map_large-period": {
+      "n": 20,
+      "min_s": 0.29356608306989074,
+      "median_s": 0.2997674999642186,
+      "p95_s": 0.36668075004126877,
+      "max_s": 0.37318500003311783
+    },
+    "depth_switch_native_plus_map": {
+      "n": 20,
+      "min_s": 0.2965057499241084,
+      "median_s": 0.3010139790130779,
+      "p95_s": 0.3704997500171885,
+      "max_s": 0.37501345796044916
+    },
+    "period_switch_native_plus_map": {
+      "n": 20,
+      "min_s": 0.29762574995402247,
+      "median_s": 0.30019333300879225,
+      "p95_s": 0.3632918749935925,
+      "max_s": 0.36709979095030576
+    },
+    "color_change_plus_map": {
+      "n": 20,
+      "min_s": 0.29374158300925046,
+      "median_s": 0.29834697948535904,
+      "p95_s": 0.36243379197549075,
+      "max_s": 0.3734262919751927
+    },
+    "drawing_parameter_change_plus_map": {
+      "n": 20,
+      "min_s": 0.2889219589997083,
+      "median_s": 0.2947724374826066,
+      "p95_s": 0.3683989580022171,
+      "max_s": 0.37191187497228384
+    },
+    "slider_drag_30_updates_plus_one_map": {
+      "n": 20,
+      "min_s": 0.29799695895053446,
+      "median_s": 0.30311904149129987,
+      "p95_s": 0.37316879094578326,
+      "max_s": 0.3741362919099629
+    },
+    "slider_drag_30_config_updates_only": {
+      "n": 20,
+      "min_s": 0.0008015419589355588,
+      "median_s": 0.0008507505408488214,
+      "p95_s": 0.0009614999871701002,
+      "max_s": 0.001315416069701314
+    },
+    "section_201_large3d": {
+      "n": 20,
+      "min_s": 0.33317724999506027,
+      "median_s": 0.33918762498069555,
+      "p95_s": 0.4079360419418663,
+      "max_s": 0.4127575419843197
+    },
+    "export_png_300_large3d": {
+      "n": 8,
+      "min_s": 0.4227868339512497,
+      "median_s": 0.42514977051177993,
+      "p95_s": 0.49612554197665304,
+      "max_s": 0.49612554197665304
+    },
+    "export_png_600_large3d": {
+      "n": 8,
+      "min_s": 0.7996749168960378,
+      "median_s": 0.8135752289672382,
+      "p95_s": 0.8971128329867497,
+      "max_s": 0.8971128329867497
+    },
+    "export_svg_300_large3d": {
+      "n": 8,
+      "min_s": 0.4144357501063496,
+      "median_s": 0.41789918747963384,
+      "p95_s": 0.4868498749565333,
+      "max_s": 0.4868498749565333
+    },
+    "map_grid_large-2d": [
+      240,
+      240
+    ],
+    "map_grid_large-3d": [
+      240,
+      240
+    ],
+    "map_grid_large-period": [
+      240,
+      240
+    ]
+  },
+  "notes": [
+    "All inputs are deterministic synthetic NetCDF files in ignored .cache/rc4-large; no real data, no network.",
+    "Cold times use a fresh ProjectState per workload; Python package imports and font cache may already be warm from the runner.",
+    "Warm timings exclude Python process startup/import; first render per workload is recorded separately.",
+    "Depth/period switches alternate native levels: 300/310 km and 40/60 s.",
+    "Config change metrics include update_config(reload/validate) + full render_map.",
+    "Slider burst differs from per-step rendering by applying 30 config updates and one final preview (UI debounce semantics).",
+    "Exports call render_export_bytes directly (same figure builders as preview) with no network/browser paint."
+  ],
+  "cache_counters": {
+    "large-2d": {},
+    "large-3d": {},
+    "large-period": {}
+  },
+  "peak_rss_mib": 1119.515625
+}

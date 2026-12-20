@@ -1,0 +1,3 @@
+# Period-axis phase velocity: all science metadata is in the NetCDF file.
+[[models]]
+path = "data/phase-period.nc"
